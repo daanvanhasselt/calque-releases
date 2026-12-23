@@ -1,0 +1,367 @@
+1
+00:00:00,600 --> 00:00:02,990
+In deze les maak je zelf een spot.
+
+2
+00:00:03,080 --> 00:00:05,300
+Je bepaalt hoe hij
+eruitziet, hoe de nummering
+
+3
+00:00:05,320 --> 00:00:08,590
+werkt en welke gegevens
+je onder het symbool ziet.
+
+4
+00:00:08,820 --> 00:00:12,690
+Werk verder in je eigen project of
+open het startbestand van les drie.
+
+5
+00:00:13,180 --> 00:00:15,530
+Controleer of Lighting actief is.
+
+6
+00:00:16,000 --> 00:00:18,150
+Open rechtsboven de bibliotheek.
+
+7
+00:00:18,240 --> 00:00:21,110
+Hier bepaal je wat alle spots
+met elkaar gemeen hebben.
+
+8
+00:00:21,620 --> 00:00:23,530
+Links zie je twee bibliotheken.
+
+9
+00:00:23,780 --> 00:00:26,650
+De bovenste gebruik je voor
+meerdere projecten op je Mac.
+
+10
+00:00:26,980 --> 00:00:29,610
+De onderste hoort bij het
+project dat nu open is.
+
+11
+00:00:30,440 --> 00:00:33,470
+Onze spot hoort voorlopig
+alleen bij Studio Noord.
+
+12
+00:00:33,640 --> 00:00:36,830
+Klik op New en kies New Project Type.
+
+13
+00:00:37,570 --> 00:00:39,720
+Geef het nieuwe type de naam Spot.
+
+14
+00:00:40,050 --> 00:00:41,830
+Die naam gebruik je straks om het in het
+
+15
+00:00:41,850 --> 00:00:44,160
+menu boven de tekening terug te vinden.
+
+16
+00:00:44,710 --> 00:00:46,140
+Kies het ronde symbool.
+
+17
+00:00:46,470 --> 00:00:50,380
+We houden het eenvoudig, zodat de reeks
+ook herkenbaar blijft als je uitzoomt.
+
+18
+00:00:50,890 --> 00:00:53,600
+Klik op het kleurvlakje en kies blauw.
+
+19
+00:00:53,770 --> 00:00:56,590
+Zet de basisgrootte op
+vierentwintig punten.
+
+20
+00:00:56,610 --> 00:00:59,360
+Zo blijft er straks
+ruimte tussen de symbolen.
+
+21
+00:00:59,630 --> 00:01:02,090
+Schakel de automatische nummering in.
+
+22
+00:01:02,110 --> 00:01:05,180
+Vul bij Prefix alleen de letter S in.
+
+23
+00:01:05,310 --> 00:01:08,220
+Bij het plaatsen voegt Calque
+zelf het volgnummer toe.
+
+24
+00:01:08,920 --> 00:01:11,470
+Het label vertelt welke spot je bedoelt.
+
+25
+00:01:11,720 --> 00:01:14,830
+Voor de aansturing hebben we
+twee aparte gegevens nodig.
+
+26
+00:01:15,160 --> 00:01:17,750
+Klik bij Fields op Add Field.
+
+27
+00:01:18,220 --> 00:01:20,210
+Noem het eerste veld Universe.
+
+28
+00:01:20,540 --> 00:01:24,170
+Daarin leggen we per armatuur
+vast in welk universe het zit.
+
+29
+00:01:24,640 --> 00:01:26,470
+Klik nog eens op Add Field.
+
+30
+00:01:26,640 --> 00:01:29,430
+Het tweede veld gebruiken
+we voor het startadres.
+
+31
+00:01:29,860 --> 00:01:33,170
+Typ Address, met dubbel d en dubbel s.
+
+32
+00:01:33,300 --> 00:01:37,130
+Herkenbare veldnamen maken het straks
+makkelijk om de juiste kolom te vinden.
+
+33
+00:01:37,960 --> 00:01:39,630
+Laat de standaardwaarden leeg.
+
+34
+00:01:39,880 --> 00:01:42,870
+We vullen de gegevens later
+in op de geplaatste spots.
+
+35
+00:01:42,920 --> 00:01:46,350
+Zo kun je met één type toch
+verschillende adressen gebruiken.
+
+36
+00:01:47,170 --> 00:01:48,600
+Ga naar de kaartindeling.
+
+37
+00:01:48,930 --> 00:01:51,840
+Laat het vinkje voor het
+label bovenaan aanstaan.
+
+38
+00:01:51,890 --> 00:01:54,560
+Dan blijft de naam van
+de spot apart zichtbaar.
+
+39
+00:01:55,110 --> 00:01:57,180
+Onder het label maken we twee rijen.
+
+40
+00:01:57,510 --> 00:02:00,060
+In elke rij komt links
+een korte omschrijving
+
+41
+00:02:00,150 --> 00:02:01,980
+en rechts de bijbehorende waarde.
+
+42
+00:02:02,810 --> 00:02:06,280
+Open in de eerste rij het
+menu waar nu de typenaam staat.
+
+43
+00:02:06,410 --> 00:02:08,760
+Kies de optie voor vaste tekst.
+
+44
+00:02:09,230 --> 00:02:12,060
+Typ een hoofdletter U en druk op Return.
+
+45
+00:02:12,190 --> 00:02:14,580
+Deze letter blijft bij
+iedere spot hetzelfde.
+
+46
+00:02:15,490 --> 00:02:17,960
+Klik op het plusje aan
+de rechterkant van de rij.
+
+47
+00:02:18,370 --> 00:02:20,920
+Let op dat je een cel
+toevoegt binnen de rij.
+
+48
+00:02:21,170 --> 00:02:24,160
+Het plusje tussen twee
+rijen maakt een nieuwe rij.
+
+49
+00:02:24,710 --> 00:02:27,620
+Kies in de tweede cel het veld Universe.
+
+50
+00:02:27,750 --> 00:02:30,420
+In de editor staan de
+instellingen onder elkaar.
+
+51
+00:02:30,470 --> 00:02:33,100
+Op de kaart verschijnen de
+twee cellen naast elkaar.
+
+52
+00:02:33,930 --> 00:02:35,920
+Maak de waarde vet met de B.
+
+53
+00:02:36,170 --> 00:02:39,320
+Zo valt straks het nummer
+meer op dan de letter ervoor.
+
+54
+00:02:40,180 --> 00:02:41,450
+Ga naar de tweede rij.
+
+55
+00:02:41,700 --> 00:02:44,370
+Hier doen we hetzelfde,
+maar dan voor het adres.
+
+56
+00:02:44,500 --> 00:02:46,890
+Vervang de notities door vaste tekst.
+
+57
+00:02:47,160 --> 00:02:49,950
+Typ de letters DMX.
+
+58
+00:02:50,040 --> 00:02:53,990
+Zo kan iemand die de tekening leest
+meteen zien wat het getal betekent.
+
+59
+00:02:54,460 --> 00:02:57,730
+Voeg met het plusje rechts
+opnieuw een cel toe aan deze rij.
+
+60
+00:02:58,320 --> 00:03:01,710
+Kies dit keer Address en
+maak ook die waarde vet.
+
+61
+00:03:01,840 --> 00:03:03,740
+Controleer even of hier echt het adres
+
+62
+00:03:03,760 --> 00:03:06,270
+staat en niet nog een keer het universe.
+
+63
+00:03:06,970 --> 00:03:08,080
+Tijd om te testen.
+
+64
+00:03:08,410 --> 00:03:13,280
+Sluit de bibliotheek, open Item en
+kies Spot uit de projectbibliotheek.
+
+65
+00:03:13,950 --> 00:03:15,900
+Klik op het midden van de lichtbrug.
+
+66
+00:03:16,030 --> 00:03:17,700
+Boven de kaart staat het label.
+
+67
+00:03:17,950 --> 00:03:20,340
+De twee vakjes voor de
+waarden zijn nog leeg.
+
+68
+00:03:20,770 --> 00:03:22,040
+Kies de selectiepijl.
+
+69
+00:03:22,290 --> 00:03:26,560
+Vul rechts een één in bij
+Universe en een negen bij Address.
+
+70
+00:03:27,030 --> 00:03:30,500
+Zie je de één naast de
+U en de negen naast DMX?
+
+71
+00:03:30,550 --> 00:03:32,460
+Dan zijn de velden goed gekoppeld.
+
+72
+00:03:32,550 --> 00:03:34,820
+Verwijder de testspot met Delete.
+
+73
+00:03:35,290 --> 00:03:37,160
+Wil je dit type vaker gebruiken?
+
+74
+00:03:37,210 --> 00:03:38,800
+Open de bibliotheek opnieuw.
+
+75
+00:03:38,970 --> 00:03:41,190
+Selecteer Spot en kies de optie om het
+
+76
+00:03:41,210 --> 00:03:43,600
+type naar de appbibliotheek te kopiëren.
+
+77
+00:03:44,030 --> 00:03:47,580
+Met Export kun je het type ook
+als bibliotheekbestand delen.
+
+78
+00:03:47,630 --> 00:03:49,300
+In de oefenmap zit een voorbeeld.
+
+79
+00:03:49,470 --> 00:03:52,900
+Je hoeft dat niet te importeren als
+je zelf al een spot hebt gemaakt.
+
+80
+00:03:53,330 --> 00:03:54,680
+Bewaar je project.
+
+81
+00:03:54,770 --> 00:03:57,230
+In de volgende les verdelen
+we zes spots over de
+
+82
+00:03:57,250 --> 00:04:00,360
+brug en plaatsen we de
+speakers op een aparte laag.

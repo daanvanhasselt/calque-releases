@@ -1,0 +1,410 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calque in beeld</title>
+<meta name="description" content="Teken stap voor stap een licht- en geluidsplan in Calque. Volg acht korte videolessen en oefen mee met de bestanden van Studio Noord.">
+<style>
+:root {
+  color-scheme:light;
+  --ink:#10293e; --muted:#526978; --line:#dbe5e9; --teal:#086d61; --wash:#e0f5ef;
+  --paper:#f5f8fa; --gap:clamp(20px,2.4vw,36px);
+  font:16px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  color:var(--ink); background:var(--paper)
+}
+* {box-sizing:border-box}
+body,h1,h2,p {margin:0}
+button,a,select,input {font:inherit; color:inherit; cursor:pointer}
+button {border:0; background:none; padding:0; text-align:left}
+a {text-decoration:none}
+button:disabled {cursor:default; opacity:.42}
+:focus-visible {outline:3px solid #2283c4; outline-offset:3px}
+[hidden] {display:none!important}
+svg {width:20px; height:20px; flex:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round; fill:none}
+.wrap {width:min(94%,1344px); margin:auto}
+header {background:white; border-bottom:1px solid var(--line)}
+header .wrap,.brand,.button,.row,.chapter,.lesson,.check {display:flex; align-items:center}
+header .wrap,.row {justify-content:space-between; gap:12px}
+header .wrap {min-height:74px}
+.brand {gap:11px; font-size:23px; letter-spacing:-.7px; font-weight:720}
+.brand svg {width:36px; height:36px; border-radius:9px; background:#53b6f5; stroke:none; fill:#0d507e}
+.brand span {font-size:15px; color:var(--muted); font-weight:500; letter-spacing:0; border-left:1px solid var(--line); margin-left:6px; padding-left:17px}
+.button {display:inline-flex; justify-content:center; gap:9px; font-size:14px; font-weight:600; line-height:20px; padding:11px 16px; border-radius:10px; white-space:nowrap; border:1px solid var(--line); background:white}
+.button:is(a,:enabled):hover,.lesson:hover,.chapter:hover {background:#eaf1f4}
+.button.primary {background:var(--teal); color:white; border-color:transparent}
+.button.primary:is(a,:enabled):hover {background:#09584e}
+.button.icon {padding-inline:11px}
+.button small {font-size:11px; font-weight:650; color:var(--muted); letter-spacing:.4px}
+main.wrap {display:grid; grid-template-columns:minmax(0,1fr) clamp(335px,28vw,380px); gap:var(--gap); padding:var(--gap) 0 52px}
+#compact {display:none}
+#player {position:relative; background:#0b2233; aspect-ratio:16/9; border-radius:16px; overflow:hidden; box-shadow:0 6px 20px #0e2c4212}
+video {width:100%; height:100%; display:block}
+video::cue {font-size:85%; background-color:#061826ed; color:white}
+#play {position:absolute; inset:0; width:100%; display:grid; place-items:center}
+#play span {display:flex; align-items:center; justify-content:center; width:clamp(54px,5.6vw,80px); aspect-ratio:1; background:white; border-radius:50%; box-shadow:0 4px 26px #05162650; transition:transform .16s}
+#play svg {width:42%; height:42%; fill:var(--ink); stroke:none; margin-left:6%}
+#play[data-resume]::after {content:attr(data-resume); position:absolute; top:calc(50% + clamp(34px,3.8vw,52px)); padding:5px 11px; background:#0b2233ed; color:white; border-radius:7px; font-size:13px}
+#play:hover span {transform:scale(1.07)}
+#play:focus-visible {outline-offset:-6px}
+#problem {position:absolute; inset:0; padding:8%; display:grid; align-content:center; text-align:center; color:white; background:#10293e}
+#problem a {text-decoration:underline}
+#heading {margin:23px 0; gap:14px; flex-wrap:wrap}
+h1 {font-size:clamp(25px,2.2vw,34px); line-height:1.15; letter-spacing:-.035em; margin-top:5px}
+h2 {font-size:18px; font-weight:650; letter-spacing:-.3px}
+#meta {color:var(--teal); font-weight:700; font-size:12px; letter-spacing:1.3px; text-transform:uppercase}
+#actions {display:flex; gap:8px; align-items:center}
+.details {border-top:1px solid var(--line); padding-top:21px}
+#chapters {display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:5px 16px; margin:12px -8px 0}
+.chapter {font-size:14px; padding:9px 8px; gap:11px; border-radius:9px; line-height:1.35}
+.chapter time {font-size:13px; padding:3px 7px; font-variant-numeric:tabular-nums; background:#e4ecf1; color:#335169; border-radius:6px}
+.chapter[aria-current] {font-weight:600; color:var(--teal)}
+.chapter[aria-current] time {color:white; background:var(--teal)}
+aside {display:flex; flex-direction:column; gap:20px; min-width:0}
+.panel {background:white; border:1px solid var(--line); border-radius:16px; padding:20px; box-shadow:0 2px 6px #11334604}
+.muted,.check {font-size:13px; color:var(--muted)}
+.progress {height:5px; background:#e6edf0; border-radius:9px; margin:15px 0 7px; overflow:hidden}
+.progress span {display:block; background:#0b9280; height:100%}
+#list {margin:14px -10px -8px}
+.lesson {gap:13px; width:100%; font-size:14px; font-weight:500; line-height:1.3; border-radius:9px; min-height:48px; padding:8px 11px}
+.lesson time {margin-left:auto; font-size:13px; color:var(--muted); font-weight:400; font-variant-numeric:tabular-nums}
+.number {display:grid; place-items:center; width:28px; height:28px; flex:none; background:#f0f4f7; border-radius:50%; color:#476073; font-size:12px; font-weight:650; font-variant-numeric:tabular-nums}
+.number svg {width:16px; height:16px; stroke-width:2.4}
+.number.done {color:var(--teal); background:var(--wash)}
+.lesson[aria-current] {background:var(--wash); color:#075d53; font-weight:650}
+.lesson[aria-current] .number {background:var(--teal); color:white}
+.lesson:first-child {margin-bottom:6px}
+.check {display:inline-flex; align-items:center; gap:7px; cursor:pointer; padding:7px 0 7px 7px}
+.check input {margin:0; width:16px; height:16px; accent-color:var(--teal)}
+#exercise h2 {display:flex; gap:9px; align-items:center}
+#exercise p {font-size:14px; color:#3e5666; margin:11px 0 15px}
+#exercise .button {width:100%; color:var(--teal); white-space:normal; justify-content:start; padding:10px 12px; gap:9px; font-size:13px}
+#exercise .button small {margin-left:auto}
+#exercise .muted {display:block; margin-top:9px; line-height:1.45}
+#exercise details {font-size:14px; margin-top:16px; padding-top:13px; border-top:1px solid var(--line)}
+summary {cursor:pointer; font-weight:600}
+#exercise details p {margin-bottom:0}
+#finish {margin:0 0 18px; padding:15px 18px; border-radius:10px; color:#075d53; background:var(--wash); font-size:15px}
+#finish a {font-weight:650; text-decoration:underline}
+@media (max-width:980px) {
+ main.wrap {display:block; max-width:820px}
+ #compact {display:flex; margin-bottom:15px; gap:12px; align-items:center; justify-content:space-between}
+ #jump {max-width:100%; min-width:0; flex:1; padding:9px; border:1px solid var(--line); border-radius:9px; background:white; font-size:15px}
+ #smallCount {white-space:nowrap}
+ #overview {display:none}
+ aside {margin-top:22px}
+ #exercise .button {width:auto; gap:12px}
+}
+@media (max-width:600px) {
+ .wrap {width:92%}
+ header .wrap {min-height:62px}
+ .brand {font-size:20px; gap:8px}
+ .brand svg {width:31px;height:31px}
+ .brand span,header small {display:none}
+ .button {padding:10px 12px}
+ .button svg {width:17px;height:17px}
+ main.wrap {padding-top:15px}
+ #player {border-radius:11px}
+ #heading {margin:16px 0}
+ #actions {width:100%; justify-content:space-between}
+ #next {margin-left:auto}
+ #chapters {grid-template-columns:1fr; gap:0}
+ .details {padding-top:14px}
+ .panel {padding:16px}
+}
+@media (prefers-reduced-motion:reduce) {#play span {transition:none}}
+</style>
+</head>
+<body>
+<svg style="position:absolute;width:0;height:0" aria-hidden="true">
+  <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-4"/></symbol>
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+  <symbol id="triangle" viewBox="0 0 24 24"><path d="M5 4Q5 1 8 3L21 11Q23 12 21 13L8 21Q5 23 5 20Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="tick" viewBox="0 0 24 24"><path d="m5 12 5 5 9-10"/></symbol>
+</svg>
+<header><div class="wrap">
+  <div class="brand">
+    <svg viewBox="0 0 36 36" aria-hidden="true"><path d="m4 15 14-7 14 7-14 7zM4 19l2-1 12 6 12-6 2 1-14 7zm0 4 2-1 12 6 12-6 2 1-14 7z"/></svg>
+    Calque <span>Videolessen</span>
+  </div>
+  <a class="button" href="resources/Studio-Noord.zip" download title="Alle startbestanden en voorbeelden">
+    <svg aria-hidden="true"><use href="#download"/></svg>Oefenpakket <small>ZIP</small>
+  </a>
+</div></header>
+<main class="wrap">
+  <section aria-labelledby="title">
+    <div id="compact"><select aria-label="Kies een les" id="jump"></select><span class="muted" id="smallCount"></span></div>
+    <div id="player">
+      <video playsinline preload="metadata"></video>
+      <button id="play" aria-label="Afspelen"><span><svg aria-hidden="true"><use href="#triangle"/></svg></span></button>
+      <div id="problem" hidden><span>Kan de video niet laden. Pak de hele zip uit en laat de map resources naast index.html staan.</span><a id="direct">Open de mp4</a></div>
+    </div>
+    <div class="row" id="heading">
+      <div aria-live="polite"><div id="meta"></div><h1 id="title"></h1></div>
+      <div id="actions">
+        <button class="button icon" id="previous" title="Vorige video" aria-label="Vorige video"><svg aria-hidden="true" style="transform:rotate(180deg)"><use href="#arrow"/></svg></button>
+        <button class="button primary" id="next"><span></span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      </div>
+    </div>
+    <div id="finish" role="status" hidden></div>
+    <div class="details">
+      <div class="row"><h2>Hoofdstukken</h2><label class="check" hidden><input type="checkbox" id="complete">Les afgerond</label></div>
+      <div id="chapters"></div>
+    </div>
+  </section>
+  <aside>
+    <nav class="panel" id="overview" aria-label="Lesoverzicht">
+      <div class="row"><h2>Lesoverzicht</h2><span class="muted" id="total"></span></div>
+      <div class="progress"><span id="bar"></span></div>
+      <div class="muted" id="count" aria-live="polite"></div>
+      <div id="list"></div>
+    </nav>
+    <section class="panel" id="exercise">
+      <h2>Zelf proberen</h2>
+      <p id="task"></p>
+      <a class="button" id="file" download><svg aria-hidden="true"><use href="#download"/></svg><span></span><small></small></a>
+      <span class="muted" id="hint"></span>
+      <details><summary>Controleer je resultaat</summary><p id="check"></p></details>
+    </section>
+  </aside>
+</main>
+<script>
+"use strict";
+const lessons = [{"title":"Eén zaal, twee plannen","start":"00 - Studio Noord.calque","extra":["Lichtplan.pdf","Audioplan.pdf"],"task":"Verken Studio Noord. Schakel in Calque de lagen voor licht, geluid, camera’s, stroom en data om de beurt in.","check":"Vergelijk Lichtplan.pdf en Audioplan.pdf. Dezelfde plattegrond laat per ploeg andere items zien.","video":"resources/videos/00-Een-zaal-twee-plannen.mp4","poster":"resources/posters/00.jpg","duration":60.0,"chapters":[[0.0,"Eén zaal, twee plannen"],[12.0,"Lagen"],[22.5,"Lichtbrug"],[32.0,"DMX-patch"],[46.0,"Twee pdf’s"],[53.8,"Zelf proberen"]],"cues":[[0.55,2.57,"Eén zaal. Twee ploegen."],[2.59,5.26,"En allebei willen ze hun eigen tekening."],[6.066,8.566,"Met Calque maak je die vanuit één project."],[8.586,11.096,"Je begint gewoon met\neen plattegrond als pdf."],[12.607,14.667,"Zet de lagen aan die je nodig hebt."],[14.687,16.027,"Hier hangen de speakers."],[16.047,17.557,"En hier staan de camera’s."],[18.698,21.648,"Ook stroompunten en\ndatapunten teken je zo in."],[22.766,25.226,"Kijk eens naar de lichtbrug. Zes spots."],[25.246,28.436,"Elk met een eigen nummer,\neen universe en een adres."],[29.38,31.49,"In de tabel zie je ze allemaal terug."],[32.694,34.284,"En dan belt de lichttechnicus."],[34.534,37.764,"Kunnen de adressen vijf tot\nen met acht toch vrij blijven?"],[38.85,41.76,"Je reserveert ze in de patch\nen berekent de reeks opnieuw."],[41.81,43.88,"Alleen de laatste twee spots schuiven door."],[46.589,49.129,"Zo krijgt de lichtploeg\nhet aangepaste lichtplan."],[49.149,50.179,"En de geluidsploeg?"],[50.269,51.859,"Die krijgt alleen de speakers te zien."],[54.288,58.198,"Zelf proberen? Plaats je eerste\nspot in de eerste tutorial."]],"file":"resources/start/Studio-Noord-00.zip"},{"title":"Je eerste spot","start":"01 - Studio Noord.calque","extra":["01 - Resultaat.calque"],"task":"Kies Lighting en plaats via Item een spot op de lichtbrug. Sleep hem naar het midden. Vul 1 in bij Universe en 9 bij Address.","check":"Op de kaart van S 1 staan U 1 en DMX 9. Verberg Lighting met het oogje. Alleen de spot verdwijnt.","video":"resources/videos/01-Je-eerste-spot.mp4","poster":"resources/posters/01.jpg","duration":103.917,"chapters":[[0.0,"Kennismaken"],[14.441,"Het oefenproject"],[28.6,"Navigeren"],[41.437,"Een spot plaatsen"],[64.68,"Verplaatsen en instellen"],[88.138,"Lagen en bewaren"]],"cues":[[0.55,2.46,"Hoi! Welkom bij Calque."],[2.79,7.18,"In deze eerste tutorial plaats je een\nspot op de lichtbrug van Studio Noord."],[7.53,9.84,"Je kunt van alles intekenen\nop een plattegrond."],[9.93,14.16,"Denk aan speakers, camera’s,\nstroompunten en datapunten."],[14.71,16.82,"Vandaag beginnen we met licht."],[17.11,19.34,"Open het oefenbestand bij deze video."],[19.43,21.9,"De plattegrond en het\ntype Spot staan al klaar."],[22.83,25.1,"Links zie je de tekeningen in je project."],[25.15,26.66,"We hebben er nu één."],[26.83,28.34,"In het midden zie je de zaal."],[28.85,30.76,"Bovenaan ligt het podium."],[30.93,33.32,"Die dunne lijn tussen\nhet podium en de stoelen?"],[33.41,34.6,"Dat is de lichtbrug."],[35.41,37.72,"Ben je bij het inzoomen\nhet overzicht kwijt?"],[37.81,40.84,"Met Command negen past de\nhele tekening weer in beeld."],[41.79,43.3,"Rechts staan de lagen."],[43.55,44.74,"Klik op Lighting."],[45.07,47.62,"Op die laag komt zo\nmeteen je spot te staan."],[48.01,50.68,"Open boven de tekening het menu Item."],[50.81,53.12,"Kies in de projectbibliotheek voor Spot."],[54.05,56.92,"Controleer rechts of je\néén spot tegelijk plaatst."],[57.25,59.16,"Klik dan links op de lichtbrug."],[59.77,61.2,"Daar is je eerste spot!"],[61.53,64.24,"De letter S en het volgnummer\nverschijnen vanzelf."],[64.92,66.55,"Wil je hem een stukje opschuiven?"],[66.6,68.27,"Kies eerst de selectiepijl."],[68.52,70.59,"Zo voorkom je dat je nog een spot plaatst."],[71.47,74.66,"Sleep de blauwe stip naar het\nmidden van de brug en laat los."],[75.78999999999999,78.42,"Rechts zie je nu de\neigenschappen van deze spot."],[78.51,82.82,"Vul bij Universe een één in,\nen bij het adres een negen."],[83.83,85.46000000000001,"Kijk maar onder de stip."],[85.51,87.7,"Daar staan nu precies die twee waarden."],[88.27,90.26,"Klik bij Lighting op het oogje."],[90.35,93.22,"De spot verdwijnt, maar de\nplattegrond blijft staan."],[93.31,95.5,"Klik nog eens en je spot is terug."],[96.37,98.72,"Bewaar je project met Command S."],[98.85,102.75999999999999,"In de volgende video begin je\nvanaf nul, met je eigen plattegrond."]],"file":"resources/start/Studio-Noord-01.zip"},{"title":"Een project voorbereiden","start":"Studio Noord.pdf","task":"Maak een leeg project, importeer de pdf en voeg de laag Regie toe. Probeer het oogje en het slotje. Activeer Lighting en bewaar het project.","check":"Open je project opnieuw. De plattegrond is zichtbaar, Regie is vergrendeld en Lighting is actief. Werk je met meerdere verdiepingen? Je kunt per verdieping een eigen pdf inladen. Een spot die je op twee pagina’s plaatst, telt als twee aparte items.","video":"resources/videos/02-Een-project-voorbereiden.mp4","poster":"resources/posters/02.jpg","duration":192.083333,"chapters":[[0.0,"Een project opzetten"],[24.333,"De pdf importeren"],[48.208,"De weergave instellen"],[83.667,"Een laag toevoegen"],[111.333,"Actief, zichtbaar of vergrendeld"],[162.625,"Bewaren en controleren"]],"cues":[[0.6,1.95,"Welkom bij Calque."],[2.2,5.07,"Vandaag maak je een nieuw\nproject voor Studio Noord."],[5.24,6.94,"Straks heb je de plattegrond in beeld,"],[6.96,9.71,"met aparte lagen voor\nde verschillende ploegen."],[9.94,13.01,"In de oefenmap zit een los\npdf-bestand van de zaal."],[13.26,14.61,"Houd dat bij de hand."],[14.78,17.33,"Je kunt deze stappen ook\nvolgen met je eigen tekening."],[18.0,21.11,"Open Calque en maak een\nnieuw project met Command N."],[21.52,23.91,"Het midden van je venster is nu nog leeg."],[24.65,27.48,"Klik in het midden op Import PDF."],[27.69,30.48,"Selecteer de pdf van\nStudio Noord en open die."],[31.39,32.5,"Kijk linksboven."],[32.59,36.02,"Daar staat een kleine versie van\nje tekening, met de naam ernaast."],[36.11,38.9,"Eén pagina, precies wat\nwe hier nodig hebben."],[39.56,43.32,"Je kunt hier bijvoorbeeld per verdieping\neen aparte pdf inladen."],[43.56,45.89,"Teken je dezelfde spot op twee pagina’s?"],[45.96,47.76,"Dan zijn dat twee losse items."],[48.54,50.21,"Zoom eens in op het podium."],[50.38,51.89,"Kun je de maten lezen?"],[52.06,56.05,"De tekening wordt groter, maar de\nmaten op de plattegrond blijven gelijk."],[56.56,60.18,"Met Command negen past de hele\npagina weer in het venster."],[60.2,62.39,"Handig als je even kwijt bent waar je zit."],[62.98,65.24,"Soms is een bouwtekening zo druk dat je"],[65.26,67.76,"eigen symbolen straks nauwelijks opvallen."],[67.78,70.41,"Kijk dan naar de schuifregelaar linksonder."],[70.92,72.67,"Schuif hem een stukje naar links."],[72.76,74.51,"De plattegrond wordt lichter."],[74.68,78.43,"Je bepaalt zelf hoeveel detail je\nop de achtergrond wilt blijven zien."],[78.7,80.89,"In onze zaal is er genoeg witruimte."],[80.94,83.21000000000001,"Zet de schuif dus weer\nhelemaal naar rechts."],[83.99,85.58,"Rechts vind je de lagen."],[85.91,87.97,"Er is er al eentje voor licht, en ook voor"],[87.99,90.98,"bijvoorbeeld audio, netwerk en stroom."],[91.53,95.16,"Stel, je wilt de positie van\nde regie apart kunnen aangeven."],[95.28999999999999,97.52000000000001,"Klik dan op het plusje boven de lijst."],[98.19,100.22,"De nieuwe laag staat bovenaan."],[100.35,103.46000000000001,"Geef hem de naam Regie en druk op Return."],[103.97,106.03999999999999,"Klik op het kleurvlakje naast de naam."],[106.37,107.4,"Ik kies paars."],[107.72999999999999,110.75999999999999,"Zo herken je de laag straks ook\naan de kleur van je aantekeningen."],[111.82,114.49000000000001,"De gemarkeerde regel is de actieve laag."],[114.53999999999999,116.37,"Daar komen nieuwe objecten terecht."],[116.7,118.25,"Laten we dat even testen."],[118.8,122.91,"Selecteer de tekstknop boven\nde tekening, of druk op de T."],[123.46,125.88,"Klik in het middenpad tussen de stoelen."],[125.9,128.73,"Typ Regie en klik buiten de tekst."],[128.9,130.25,"Zie je de paarse letters?"],[131.0,133.22,"Klik bij Regie op het oogje."],[133.24,135.39,"Alleen de aantekening verdwijnt."],[135.62,137.56,"De stoelen horen bij de pdf."],[137.57999999999998,138.93,"Die blijven dus staan."],[139.1,140.85,"Klik nog een keer op het oogje."],[141.28,142.82999999999998,"Kies de selectiepijl."],[142.96,146.51,"Klik op je testtekst en\nverwijder hem met de Delete-toets."],[147.06,148.89,"Het slotje heeft een andere functie."],[149.14,152.41,"Daarmee voorkom je dat je per\nongeluk iets wijzigt op die laag."],[152.57999999999998,154.81,"Zet de laag Regie op slot."],[155.32,156.75,"Klik nu op Lighting."],[157.07999999999998,159.22,"Controleer of de regel gemarkeerd is,"],[159.24,162.19,"het oogje aan staat en het slotje open is."],[162.93,165.31,"Bewaar het project met Command S."],[165.32999999999998,168.84,"Geef het een herkenbare naam en\nkies waar je het wilt bewaren."],[169.51,170.54,"Sluit het venster."],[170.87,173.42000000000002,"Open daarna het opgeslagen project opnieuw."],[173.67000000000002,177.94,"De pdf zit in het project, dus je hoeft\nhem niet nog een keer te importeren."],[178.41,183.04,"Zie je de plattegrond, de vergrendelde\nlaag Regie en de actieve laag Lighting?"],[183.29,185.48,"Dan ben je klaar om items te maken."],[185.95,188.33,"In de volgende les maken\nwe een spot, met een eigen"],[188.35,191.3,"symbool en een kaart voor\nde technische gegevens."]],"file":"resources/start/Studio-Noord.pdf"},{"title":"Een eigen itemtype","start":"03 - Project.calque","extra":["Spot.calquelib"],"task":"Maak in de projectbibliotheek het type Spot. Stel automatische labels in met de letter S. Maak voor Universe en Address elk een eigen kaartrij.","check":"Vul op een testspot 1 en 9 in. Zie je U 1 en DMX 9? Verwijder dan de testspot. Spot.calquelib bevat het voorbeeldtype.","video":"resources/videos/03-Een-eigen-itemtype.mp4","poster":"resources/posters/03.jpg","duration":241.167,"chapters":[[0.0,"Een type voor je project"],[37.25,"Naam, symbool en label"],[68.625,"Twee gegevensvelden"],[106.792,"De eerste kaartrij"],[159.792,"De tweede kaartrij"],[186.667,"Testen en hergebruiken"]],"cues":[[0.6,2.99,"In deze les maak je zelf een spot."],[3.08,5.3,"Je bepaalt hoe hij\neruitziet, hoe de nummering"],[5.32,8.59,"werkt en welke gegevens\nje onder het symbool ziet."],[8.82,12.69,"Werk verder in je eigen project of\nopen het startbestand van les drie."],[13.18,15.53,"Controleer of Lighting actief is."],[16.0,18.15,"Open rechtsboven de bibliotheek."],[18.24,21.11,"Hier bepaal je wat alle spots\nmet elkaar gemeen hebben."],[21.62,23.53,"Links zie je twee bibliotheken."],[23.78,26.65,"De bovenste gebruik je voor\nmeerdere projecten op je Mac."],[26.98,29.61,"De onderste hoort bij het\nproject dat nu open is."],[30.44,33.47,"Onze spot hoort voorlopig\nalleen bij Studio Noord."],[33.64,36.83,"Klik op New en kies New Project Type."],[37.57,39.72,"Geef het nieuwe type de naam Spot."],[40.05,41.83,"Die naam gebruik je straks om het in het"],[41.85,44.16,"menu boven de tekening terug te vinden."],[44.71,46.14,"Kies het ronde symbool."],[46.47,50.38,"We houden het eenvoudig, zodat de reeks\nook herkenbaar blijft als je uitzoomt."],[50.89,53.6,"Klik op het kleurvlakje en kies blauw."],[53.77,56.59,"Zet de basisgrootte op\nvierentwintig punten."],[56.61,59.36,"Zo blijft er straks\nruimte tussen de symbolen."],[59.63,62.09,"Schakel de automatische nummering in."],[62.11,65.18,"Vul bij Prefix alleen de letter S in."],[65.31,68.22,"Bij het plaatsen voegt Calque\nzelf het volgnummer toe."],[68.92,71.47,"Het label vertelt welke spot je bedoelt."],[71.72,74.83,"Voor de aansturing hebben we\ntwee aparte gegevens nodig."],[75.16,77.75,"Klik bij Fields op Add Field."],[78.22,80.21000000000001,"Noem het eerste veld Universe."],[80.53999999999999,84.17,"Daarin leggen we per armatuur\nvast in welk universe het zit."],[84.64,86.47,"Klik nog eens op Add Field."],[86.64,89.43,"Het tweede veld gebruiken\nwe voor het startadres."],[89.86,93.17,"Typ Address, met dubbel d en dubbel s."],[93.3,97.13,"Herkenbare veldnamen maken het straks\nmakkelijk om de juiste kolom te vinden."],[97.96000000000001,99.63,"Laat de standaardwaarden leeg."],[99.88,102.87,"We vullen de gegevens later\nin op de geplaatste spots."],[102.92,106.35,"Zo kun je met één type toch\nverschillende adressen gebruiken."],[107.17,108.6,"Ga naar de kaartindeling."],[108.93,111.84,"Laat het vinkje voor het\nlabel bovenaan aanstaan."],[111.89,114.56,"Dan blijft de naam van\nde spot apart zichtbaar."],[115.11,117.18,"Onder het label maken we twee rijen."],[117.50999999999999,120.06,"In elke rij komt links\neen korte omschrijving"],[120.15,121.98,"en rechts de bijbehorende waarde."],[122.81,126.28,"Open in de eerste rij het\nmenu waar nu de typenaam staat."],[126.41,128.76,"Kies de optie voor vaste tekst."],[129.23,132.06,"Typ een hoofdletter U en druk op Return."],[132.19,134.58,"Deze letter blijft bij\niedere spot hetzelfde."],[135.49,137.96,"Klik op het plusje aan\nde rechterkant van de rij."],[138.37,140.92000000000002,"Let op dat je een cel\ntoevoegt binnen de rij."],[141.17000000000002,144.16,"Het plusje tussen twee\nrijen maakt een nieuwe rij."],[144.71,147.62,"Kies in de tweede cel het veld Universe."],[147.75,150.42000000000002,"In de editor staan de\ninstellingen onder elkaar."],[150.47,153.1,"Op de kaart verschijnen de\ntwee cellen naast elkaar."],[153.93,155.92000000000002,"Maak de waarde vet met de B."],[156.17000000000002,159.32,"Zo valt straks het nummer\nmeer op dan de letter ervoor."],[160.18,161.45,"Ga naar de tweede rij."],[161.7,164.37,"Hier doen we hetzelfde,\nmaar dan voor het adres."],[164.5,166.89,"Vervang de notities door vaste tekst."],[167.16,169.95,"Typ de letters DMX."],[170.04,173.99,"Zo kan iemand die de tekening leest\nmeteen zien wat het getal betekent."],[174.46,177.73,"Voeg met het plusje rechts\nopnieuw een cel toe aan deze rij."],[178.32,181.71,"Kies dit keer Address en\nmaak ook die waarde vet."],[181.84,183.74,"Controleer even of hier echt het adres"],[183.76,186.27,"staat en niet nog een keer het universe."],[186.97,188.08,"Tijd om te testen."],[188.41,193.28,"Sluit de bibliotheek, open Item en\nkies Spot uit de projectbibliotheek."],[193.95,195.9,"Klik op het midden van de lichtbrug."],[196.03,197.7,"Boven de kaart staat het label."],[197.95,200.34,"De twee vakjes voor de\nwaarden zijn nog leeg."],[200.77,202.04,"Kies de selectiepijl."],[202.29,206.56,"Vul rechts een één in bij\nUniverse en een negen bij Address."],[207.03,210.5,"Zie je de één naast de\nU en de negen naast DMX?"],[210.55,212.46,"Dan zijn de velden goed gekoppeld."],[212.55,214.82,"Verwijder de testspot met Delete."],[215.29,217.16,"Wil je dit type vaker gebruiken?"],[217.21,218.8,"Open de bibliotheek opnieuw."],[218.97,221.19,"Selecteer Spot en kies de optie om het"],[221.21,223.6,"type naar de appbibliotheek te kopiëren."],[224.03,227.57999999999998,"Met Export kun je het type ook\nals bibliotheekbestand delen."],[227.63,229.3,"In de oefenmap zit een voorbeeld."],[229.47,232.9,"Je hoeft dat niet te importeren als\nje zelf al een spot hebt gemaakt."],[233.32999999999998,234.68,"Bewaar je project."],[234.77,237.23,"In de volgende les verdelen\nwe zes spots over de"],[237.25,240.36,"brug en plaatsen we de\nspeakers op een aparte laag."]],"file":"resources/start/Studio-Noord-03.zip"},{"title":"Items plaatsen en bewerken","start":"04 - Bibliotheek.calque","extra":["Speaker.svg"],"task":"Plaats zes spots op de lichtbrug en verdeel ze gelijkmatig. Probeer ook Grid. Teken twee speakers op Audio en voeg een tekst met een pijl toe.","check":"Verberg de lagen om de beurt. Lighting bevat zes spots. Audio bevat de speakers, de tekst en de pijl.","video":"resources/videos/04-Items-plaatsen-en-bewerken.mp4","poster":"resources/posters/04.jpg","duration":210.25,"chapters":[[0.0,"Een zaal inrichten"],[27.792,"Losse spots plaatsen"],[67.375,"Uitlijnen en verdelen"],[105.208,"Een rij in één keer"],[150.583,"Speakers en een aanwijzing"],[189.5,"De lagen controleren"]],"cues":[[0.6,1.95,"Welkom bij Calque."],[2.36,6.63,"We hangen zes spots op de lichtbrug en\nzetten twee speakers naast het podium."],[6.84,8.95,"Kijk eens naar de\nafstanden tussen de spots."],[9.0,10.87,"Hoe krijg je die zo mooi gelijk?"],[11.5,13.8,"Open het startbestand van les vier."],[13.82,16.49,"Hier staan allebei de\ntypes al in de bibliotheek."],[16.7,19.08,"Links op de tekening zie je de coulissen."],[19.1,22.13,"De dunne lijn vóór het\npodium is onze lichtbrug."],[22.64,24.62,"Klik rechts op Lighting."],[24.64,27.35,"Alles wat je nu tekent, komt op deze laag."],[28.17,32.24,"Open boven de tekening\nhet menu Item en kies Spot."],[32.51,34.73,"Rechts staat de manier van plaatsen."],[34.75,36.05,"Begin met Single."],[36.07,40.18,"Dat is handig als je van elk armatuur\nal precies weet waar het moet komen."],[40.45,43.64,"Klik op de brug, iets\nrechts van de linker steun."],[43.87,45.65,"Daar is de eerste spot."],[45.67,48.46,"De twee waarden onder het\nlabel vullen we later in."],[48.97,50.56,"Zet de tweede ernaast."],[50.65,54.2,"Probeer hem eens iets hoger te zetten,\ndan kunnen we zo het verschil zien."],[54.75,58.1,"Plaats de derde en de vierde\neen stukje verder naar rechts."],[58.19,60.82,"Laat gerust wat extra\nruimte tussen de spots."],[61.33,63.32,"En dan nog twee aan het eind van de brug."],[63.65,66.88,"Druk op de V om terug te\ngaan naar de selectiepijl."],[67.74,71.77,"Begin op een leeg stuk van de\ntekening, links boven de eerste spot."],[71.9,74.73,"Sleep een kader tot\nvoorbij de laatste kaart."],[75.2,76.38,"Kijk even rechts."],[76.4,78.87,"Daar zie je of je alle zes\nde spots te pakken hebt."],[79.62,82.77,"Pak een blauw rondje vast en\nsleep het een stukje omhoog."],[82.82,84.05,"De rest gaat mee."],[84.18,86.89,"Maak die beweging weer\nongedaan met Command Z."],[87.72,91.95,"Ga boven in de menubalk naar\nArrange en kies Align Middle."],[92.12,93.55,"Kijk naar de blauwe rondjes."],[93.72,95.22999999999999,"Ze hangen nu op één lijn."],[96.06,99.09,"Kies in hetzelfde menu\nDistribute Horizontally."],[99.42,101.52000000000001,"De buitenste spots blijven staan."],[101.53999999999999,104.93,"De vier ertussen schuiven op\ntot de afstanden gelijk zijn."],[105.43,106.85,"Dat kan ook in één keer."],[106.87,108.86,"We proberen het op dezelfde plek."],[109.03,113.34,"Controleer of alleen de zes spots\ngeselecteerd zijn en druk op Delete."],[113.85,117.16,"Kies opnieuw Spot en klik rechts op Grid."],[117.28999999999999,120.56,"Met een raster kun je\nook één enkele rij maken."],[120.91,123.18,"Sleep een smalle rechthoek over de brug."],[123.31,126.74,"Leg het midden van het kader op de\nlijn waar de spots moeten hangen."],[126.97,129.6,"Met de hoekpunten kun je\nde breedte nog aanpassen."],[129.73,133.36,"De linker en de rechter rand bepalen\nwaar de buitenste spots komen."],[133.75,135.26,"Gebruik de pijltjes rechts."],[135.75,139.62,"Zet het aantal rijen op één\nen het aantal kolommen op zes."],[140.09,141.84,"Staat er zes onder de instellingen?"],[142.01,143.36,"Klik dan op Place."],[143.95,145.38,"Daar hangt de hele rij."],[145.79,150.1,"Ga met de V terug naar selecteren\nen klik op een leeg stuk van de zaal."],[151.0,152.03,"Nu de speakers."],[152.36,154.35,"Klik eerst op de laag Audio."],[154.52,157.95,"Zo kun je straks de luidsprekers\nlos van het licht bekijken."],[158.18,163.25,"Kies bij Item het type Speaker en\ncontroleer rechts of Single weer aanstaat."],[163.52,166.15,"Klik links op het podium,\nvlak bij de voorrand."],[166.32,169.59,"De luidspreker krijgt\nvanzelf het label PA 1."],[170.26,173.05,"Zet de tweede op dezelfde\nhoogte aan de andere kant."],[173.72,176.03,"Met de T kies je het tekstgereedschap."],[176.2,180.11,"Klik schuin boven de linker\nspeaker en typ PA links."],[180.36,181.87,"Rond de tekstbewerking af."],[182.46,183.73,"Druk nu op de A."],[184.06,186.61,"Sleep vanaf de tekst in\nde richting van de speaker."],[186.86,189.01,"De punt van de pijl komt waar je loslaat."],[189.91,191.02,"Tijd voor de controle."],[191.27,193.1,"Verberg Lighting met het oogje."],[193.35,196.02,"Zie je de twee speakers,\nde tekst en de pijl?"],[196.41,198.72,"Zet het licht weer aan en verberg Audio."],[198.97,201.76,"Nu horen alleen de zes\nspots over te blijven."],[201.99,204.78,"Maak beide lagen weer\nzichtbaar en bewaar je werk."],[204.82999999999998,206.97,"In de volgende les\ntellen we het materiaal en"],[206.99,209.46,"vullen we voor alle spots het universe in."]],"file":"resources/start/Studio-Noord-04.zip"},{"title":"Gegevens en aantallen","start":"05 - Plaatsing.calque","task":"Filter de tabel op Spot. Selecteer de zes spots op de tekening en vul voor alle zes universe 1 in. Wis de filters en groepeer in Summary op type.","check":"Je telt zes spots en twee speakers. Op elke spot staat U 1. De adressen vul je in de volgende les in.","video":"resources/videos/05-Gegevens-en-aantallen.mp4","poster":"resources/posters/05.jpg","duration":191.25,"chapters":[[0.0,"Een materiaallijst lezen"],[45.208,"Filteren op type"],[65.292,"Een label terugvinden"],[98.542,"Zes spots tegelijk invullen"],[136.167,"De invoer controleren"],[157.667,"Tellen per type"]],"cues":[[0.6,1.95,"Welkom bij Calque."],[2.36,5.55,"De verhuurder wil weten hoeveel\nspots en speakers er mee moeten."],[5.88,8.5,"Dat kunnen we rechtstreeks\nuit de tekening halen."],[8.52,11.51,"En we kunnen meteen de\ngegevens van de spots aanvullen."],[12.14,13.81,"Open het project van les vijf."],[14.3,15.81,"Kijk naar de linker speaker."],[16.38,19.09,"Tellen de tekst en de pijl\nernaast eigenlijk ook mee?"],[19.5,20.45,"Laten we eens kijken."],[21.28,23.51,"Klik boven in het venster op Table."],[23.84,26.71,"Zo bekijk je dezelfde\ntekening als een lijst."],[27.38,30.01,"In dit overzicht heeft\nieder item een eigen rij."],[30.42,35.05,"Links staat de tekening, dan\nde pagina, de laag en het type."],[36.04,39.71,"In de kolom met de labels herken\nje de zes spots en de twee speakers."],[40.2,43.22,"De tekst en de pijl zijn\naanwijzingen op de tekening."],[43.24,44.51,"Die tellen dus niet mee."],[45.81,47.64,"We werken eerst aan de spots."],[47.81,51.88,"Open het filter Type onder\nhet zoekvak en vink Spot aan."],[52.71,54.9,"De rijen met speakers zijn uit beeld."],[55.03,58.01,"Het filter verandert alleen\nwelke items je hier ziet."],[58.03,60.62,"Je speakers staan nog\ngewoon op de plattegrond."],[60.85,62.15,"Kijk linksonder."],[62.17,65.04,"Je ziet nu zes van de acht items."],[65.54,67.97,"Stel dat iemand belt over de derde spot."],[68.1,73.37,"Klik in het zoekvak en typ de letter\nS, een spatie en het cijfer drie."],[73.64,75.83,"Nu heb je alleen die ene rij."],[76.2,78.66,"Rechts van het label\nstaan twee lege velden,"],[78.68,81.07,"voor het universe en het startadres."],[81.9,83.49,"Wil je één waarde corrigeren?"],[83.74,88.21000000000001,"Selecteer de cel, druk op Return,\ntyp de waarde en bevestig."],[88.78,93.17,"Hier krijgen alle spots hetzelfde\nuniverse, dus dat doen we zo in één keer."],[94.0,95.75,"Klik op het kruisje in het zoekvak."],[96.0,98.15,"Het filter op het type blijft staan."],[98.81,100.4,"Daar zijn de zes spots weer."],[100.97,103.2,"Ga terug naar het venster\nmet de plattegrond."],[103.63,107.38,"Druk op de V en sleep een\nselectiekader om de zes spots."],[107.78999999999999,109.89,"Begin net onder de labels van de speakers,"],[109.91,111.86,"zodat die buiten de selectie blijven."],[112.69,115.0,"Controleer rechts het aantal en het type."],[115.33,117.88,"Zes stuks, allemaal van het type Spot."],[118.45,121.4,"Nu kun je één wijziging op\nde hele selectie toepassen."],[122.07,123.66,"Klik bij Universe."],[123.91,125.98,"Typ een één en druk op Return."],[126.39,128.05,"Laat het adres nog even leeg."],[128.07,130.46,"Daar krijgt iedere spot\nstraks een ander getal."],[131.21,132.24,"Kijk op de brug."],[132.57,135.52,"Bij alle zes de spots\nstaat nu een één naast de U."],[136.66,138.09,"Ga terug naar de tabel."],[138.18,140.45,"Filter zo nodig opnieuw op Spot."],[140.57999999999998,143.61,"Loop de kolom Universe\nvan boven naar beneden na."],[143.7,145.32999999999998,"Zes keer een één."],[145.96,147.87,"Nu willen we ook de speakers meetellen."],[148.12,150.47,"Klik rechts op Clear filters."],[150.86,152.45,"De speakers staan er weer bij."],[152.86,154.13,"Zie je de streepjes?"],[154.22,157.01,"De speakers in ons project hebben\ndie twee velden helemaal niet."],[157.99,161.1,"Klik rechtsboven op Summary\nom de aantallen te bekijken."],[161.77,164.64,"We beginnen met één totaal. Acht stuks."],[165.05,167.6,"Voor de verhuurder willen\nwe dat aantal uitsplitsen."],[168.19,171.29,"Klik links bij de groepen\nop het plusje en kies Type."],[171.31,174.1,"Klap zo nodig het totaal\nopen met het pijltje."],[174.53,177.84,"Twee speakers en zes spots. Samen acht."],[177.97,180.59,"Zo kun je straks ook\ncamera’s, stroompunten of"],[180.61,183.6,"datapunten tellen, als je\ndaar eigen types voor maakt."],[184.07,185.18,"Bewaar je project."],[185.43,187.33,"In de volgende les verdelen we de zes"],[187.35,190.46,"startadressen automatisch,\nvan links naar rechts."]],"file":"resources/start/Studio-Noord-05.zip"},{"title":"Sequenties maken","start":"06 - Universe.calque","task":"Maak Frontlicht van links naar rechts. Koppel de regel DMX aan Address met startwaarde 1 en stapgrootte 1. Probeer daarna 5-8 bij Skip numbers.","check":"S 5 krijgt adres 9. Wis het bereik, herbereken en klik op Apply. Voor de volgende les lopen de adressen weer van 1 tot en met 6.","video":"resources/videos/06-Sequenties-maken.mp4","poster":"resources/posters/06.jpg","duration":225.917,"chapters":[[0.0,"Van links naar rechts"],[34.25,"De volgorde vastleggen"],[82.833,"Een regel voor Address"],[111.292,"Startwaarde en stapgrootte"],[139.417,"Voorstellen en toepassen"],[167.125,"Nummers overslaan"]],"cues":[[0.6,1.95,"Welkom bij Calque."],[2.28,4.51,"Op deze lichtbrug hangen zes spots."],[4.76,7.95,"We geven ze automatisch een\nadres, van links naar rechts."],[8.28,11.71,"En wat gebeurt er als je halverwege\neen paar nummers wilt overslaan?"],[12.54,14.01,"Open les zes."],[14.14,18.05,"Op de bovenste regel van elke\nkaart staat al universe één."],[18.38,20.21,"De onderste regel is leeg."],[20.3,22.21,"Die gaan we invullen met een sequentie."],[22.96,26.55,"Pak de selectiepijl en sleep\neen kader om alle zes de spots."],[26.88,28.47,"Laat de luidsprekers erbuiten."],[29.22,33.69,"Controleer rechts het aantal en klik\nonder de gegevens op Create sequence."],[34.67,38.22,"Een sequentie is een lijst van\nitems in een vaste volgorde."],[38.35,40.42,"We noemen deze lijst Frontlicht."],[41.17,43.48,"Noem de eerste sectie Lichtbrug."],[43.57,45.91,"Met secties kun je later\nbijvoorbeeld de linker en"],[45.93,48.6,"de rechter kant van het\npodium uit elkaar houden."],[49.11,52.54,"We willen dat de positie op de\nplattegrond de volgorde bepaalt."],[52.63,54.82,"Kies daarom Spatial order."],[55.29,59.48,"Kies bij het patroon de\nleesvolgorde en bij de as voor rijen."],[59.61,61.36,"We hebben hier maar één rij."],[61.87,65.14,"Zet de horizontale richting\nop links naar rechts."],[65.31,67.77,"Zou je de bekabeling vanaf\nde andere kant beginnen?"],[67.79,70.34,"Dan kun je hier de richting omdraaien."],[70.61,72.03999999999999,"Loop de lijst even na."],[72.13,74.68,"Op de eerste plek staat\nde meest linkse spot."],[75.01,78.16,"Onderaan staat de zesde,\nhelemaal rechts op de brug."],[78.63,80.38,"Klik op Create Sequence."],[80.71000000000001,82.3,"De volgorde ligt nu vast."],[83.28,84.55,"Hier zie je de sequentie."],[84.88,87.86,"De lijst bevat zes items,\nmaar er is nog geen regel"],[87.88,90.31,"die vertelt wat er in\nhet adresveld moet komen."],[90.82,93.45,"Klik rechts bij de regels op Add Rule."],[94.2,97.07,"Geef de regel de naam DMX."],[97.16,99.39,"Zo herken je hem straks in het overzicht."],[99.9,103.41,"Naast Spot kies je het veld dat\ndeze regel straks mag veranderen."],[104.08,107.27000000000001,"Kies Address. Controleer die keuze even."],[107.36,110.91,"Het universe hebben we al\ningevuld en dat willen we zo laten."],[111.61,113.4,"Begin op adres één."],[113.45,116.47999999999999,"Dat is in dit voorbeeld\nhet eerste vrije adres."],[116.99000000000001,119.65,"Onze oefenspots gebruiken elk één kanaal."],[119.67,121.85,"Kies een vaste stap van één."],[121.87,123.9,"Gebruikt jouw armatuur meer kanalen?"],[123.95,127.54,"Stem dan de stap af op de\ngekozen modus van het armatuur."],[127.81,131.24,"Laat het vak voor over\nte slaan nummers nog leeg."],[131.41,136.04,"Zet de bovengrens op vijfhonderdtwaalf,\nhet laatste kanaal in een universe."],[136.55,139.02,"Bewaar de regel met Save Rule."],[139.76,142.71,"Rechtsboven zie je dat de reeks\nopnieuw berekend moet worden."],[143.04,144.63,"Klik op Recalculate."],[145.3,147.17000000000002,"Je krijgt eerst een voorstel."],[147.3,151.17000000000002,"Links van elk pijltje zie je\nde oude waarde, hier nog leeg."],[151.3,154.77,"Rechts staan de nieuwe adressen,\nvan één tot en met zes."],[155.24,156.27,"Klopt de volgorde?"],[156.44,157.95,"Klik dan op Apply."],[158.28,160.63,"Pas nu worden de adressen ingevuld."],[161.1,164.29,"Terug op de tekening zie\nje overal universe één."],[164.38,166.53,"Daaronder lopen de adressen netjes op."],[167.59,169.9,"Stel dat we vier nummers willen overslaan."],[170.23,173.9,"Ga terug naar Frontlicht en\nklik naast de regel op Edit."],[174.17000000000002,179.16,"Typ bij Skip numbers een vijf,\neen streepje en een acht."],[179.29,182.84,"Daarmee sla je in deze regel\nvijf tot en met acht over."],[182.97,185.68,"Bewaar en klik opnieuw op Recalculate."],[186.35,188.89,"Kijk, nu zijn er maar twee wijzigingen."],[188.91,191.22,"Vijf wordt negen en zes wordt tien."],[191.55,192.66,"Klik op Apply."],[193.41,195.16,"Zoom in op de vijfde spot."],[195.49,197.843,"Zijn naam is nog steeds S vijf."],[197.863,199.48,"Zijn adres is nu negen."],[199.89,203.07999999999998,"Het label en het adres kun je\ndus los van elkaar gebruiken."],[203.51,205.1,"We draaien de proef terug."],[205.19,209.26,"Open de regel, wis de vijf tot en\nmet de acht en bewaar hem opnieuw."],[209.93,211.92000000000002,"Bereken de reeks nog één keer."],[212.09,215.28,"Zie je dat negen en tien\nteruggaan naar vijf en zes?"],[215.37,218.04,"Pas de wijzigingen toe\nen bewaar je project."],[218.51,220.32999999999998,"In de volgende les houden we dezelfde"],[220.35,222.78,"vier adressen vrij voor het hele project."],[222.82999999999998,225.14,"Dat doen we in de DMX-patch."]],"file":"resources/start/Studio-Noord-06.zip"},{"title":"De DMX-patch","start":"07 - Sequentie.calque","task":"Koppel Universe en Address aan de velden van Spot. Kies voor de oefenspots één kanaal per armatuur. Reserveer 5 tot en met 8 in universe 1 en herbereken Frontlicht.","check":"De patch toont zes bezette kanalen, vier reserveringen en nul conflicten. De adressen zijn 1, 2, 3, 4, 9 en 10.","video":"resources/videos/07-De-DMX-patch.mp4","poster":"resources/posters/07.jpg","duration":212.958333,"chapters":[[0.0,"Vier kanalen vrijhouden"],[40.208,"De velden koppelen"],[79.75,"De patch lezen"],[104.458,"Adressen reserveren"],[137.792,"De conflicten oplossen"],[185.708,"Het resultaat controleren"]],"cues":[[0.6,2.15,"Welkom bij Calque."],[2.2,3.39,"De zaal belt."],[3.56,7.66,"In universe één moeten de adressen\nvijf tot en met acht vrij blijven."],[7.68,10.46,"Twee van onze spots zitten\nprecies in dat bereik."],[10.48,11.95,"Hoe lossen we dat op?"],[12.62,14.61,"Open het project van les zeven."],[14.7,17.2,"Kijk naar de laatste\ntwee kaarten op de brug."],[17.22,19.45,"Daar staan nu vijf en zes."],[19.74,23.33,"In de vorige les sloegen we\nnummers over in één regel."],[23.6,28.26,"Deze keer geldt de afspraak voor het\nhele project, binnen één universe."],[28.28,31.91,"Open de DMX-patch met Shift,\nCommand en de letter D."],[32.82,36.77,"Bij de eerste keer openen moet je\neven aangeven waar de gegevens staan."],[36.98,39.81,"Klik in het midden op Choose Item Types."],[40.51,42.02,"Vink Spot aan."],[42.51,46.1,"Dit is het enige type in ons project\ndat een DMX-adres nodig heeft."],[47.01,49.36,"De eerste keuze is het startadres."],[49.49,53.52,"Kies hier het veld Address dat we\nzelf in de bibliotheek hebben gemaakt."],[54.07,56.3,"Kies daarnaast het veld Universe."],[56.63,60.77,"Zo leest de patch voor elk armatuur\nhet universe van de eigen kaart."],[60.79,63.74,"Dat werkt ook als je later een\nspot in een ander universe hangt."],[64.73,68.31,"Rechts stel je in hoeveel\nkanalen één spot gebruikt."],[68.33,70.35,"Onze oefenspot gebruikt er één."],[70.37,72.87,"Kies dus een vaste waarde van één."],[72.89,76.4,"Gebruik in je eigen plan de\nkanaalbreedte van je armatuur."],[76.67,79.53999999999999,"Klik op Apply om de patch te bekijken."],[80.013,83.513,"Dit zijn de vijfhonderdtwaalf\nkanalen van universe één."],[83.533,87.55,"Kijk linksboven altijd even of je\nhet juiste universe voor je hebt."],[87.82,90.08,"De eerste zes vakjes zijn lichtblauw."],[90.1,91.76,"Dat betekent bezet."],[91.78,93.64,"Er zijn nog geen conflicten."],[93.66,95.00999999999999,"Grijs is vrij."],[95.84,97.74000000000001,"Klik op een bezet kanaal."],[97.75999999999999,101.59,"Rechts zie je bij welk item het\nhoort en op welke tekening het staat."],[101.75999999999999,103.91,"Op kanaal één vinden we de eerste spot."],[104.89,106.56,"Tijd om ruimte te maken."],[106.72999999999999,108.24000000000001,"Begin in vakje vijf."],[108.57,112.32,"Houd de muisknop ingedrukt,\nsleep naar acht en laat daar los."],[113.07,115.86,"Lees rechts boven de knoppen\nwat je hebt geselecteerd."],[116.11,118.58,"Universe één, vijf tot en met acht."],[119.15,121.94,"Onder de knoppen staan de\ntwee spots die dit raakt."],[122.37,124.16,"Klik op Reserve."],[124.37,127.0,"Let nu op de kleur van de vier vakjes."],[127.23,129.25,"Zeven en acht worden oranje."],[129.27,132.01,"Die waren vrij en zijn nu gereserveerd."],[132.03,133.93,"Vijf en zes zijn rood."],[133.95,137.5,"Die zijn óók gereserveerd,\nmaar daar staan nog spots op."],[138.0,139.94,"Rechts staan de twee meldingen."],[139.96,144.79,"Bij allebei zie je het label, het\nuniverse en het gereserveerde adres."],[145.06,149.53,"Met het vizier naast de eerste melding\nspring je naar die spot op de tekening."],[149.8,152.06,"Op de kaart staat nog altijd vijf."],[152.07999999999998,156.59,"De reservering waarschuwt ons dus,\nmaar verplaatst de spot niet vanzelf."],[156.82,159.48,"We laten de bestaande\nsequentie het werk doen."],[159.5,163.45,"Klik bovenaan op Sequences\nen kies Frontlicht."],[163.92000000000002,165.59,"Laat de regel zoals hij is."],[166.0,167.91,"Klik op Recalculate."],[168.07999999999998,169.91,"Door de koppeling met de patch weet de"],[169.96,172.31,"sequentie welke adressen ze moet overslaan."],[172.57999999999998,174.09,"Kijk naar het voorstel."],[174.18,176.49,"Alleen de laatste twee spots veranderen."],[176.57999999999998,180.25,"De eerste krijgt het\neerstvolgende vrije adres, negen."],[180.34,182.17,"De tweede gaat naar tien."],[182.68,185.31,"Klik op Apply en ga terug naar de patch."],[186.05,188.72,"Zie je de vier oranje\nvakjes tussen de blauwe?"],[188.85,192.96,"Zes kanalen in gebruik, vier\ngereserveerd en nul conflicten."],[193.43,196.86,"Lees op de tekening de onderste\nregel van links naar rechts."],[196.95,200.86,"Eén, twee, drie, vier, negen en tien."],[201.27,203.86,"Het universe is overal één gebleven."],[203.99,205.5,"Bewaar dit resultaat."],[205.93,207.96,"Nu kunnen de tekeningen naar de ploegen."],[208.09,212.16,"In de laatste les maken we voor\nlicht en geluid elk een eigen pdf."]],"file":"resources/start/Studio-Noord-07.zip"},{"title":"Exports en revisies","start":"08 - Patch.calque","extra":["08 - Resultaat.calque","Uitgaven les 08"],"task":"Maak een snelle pdf en daarna twee exportplannen. Kies per plan de juiste laag, stel het titelblok in en bewaar voor beide plannen revisie 01 met een kopie.","check":"Open beide pdf’s via History. Vergelijk je plannen met de map ‘Uitgaven les 08’. In ‘08 - Resultaat.calque’ vind je de bewaarde revisies terug.","video":"resources/videos/08-Exports-en-revisies.mp4","poster":"resources/posters/08.jpg","duration":264.042,"chapters":[[0.0,"Een snelle pdf"],[49.958,"Een exportplan maken"],[83.208,"Lagen en papier instellen"],[116.792,"Titelblok en voorvertoning"],[168.542,"Een revisie bewaren"],[219.875,"Een plan voor elke ploeg"]],"cues":[[0.6,3.26,"Welkom bij de laatste les van Calque."],[3.28,7.5,"De spots hangen, de adressen kloppen\nen de speakers staan op hun plek."],[7.52,9.74,"Nu wil de lichtploeg een lichtplan."],[9.76,12.75,"En de geluidsploeg wil\nalleen de speakers zien."],[13.06,15.29,"Open het startbestand van les acht."],[15.5,18.53,"Eerst maken we even snel\neen pdf voor overleg."],[18.78,21.09,"Verberg de laag Audio met het oogje."],[22.08,23.43,"Kijk naar het podium."],[23.6,26.35,"De luidsprekers en de\ngroene tekst zijn weg."],[26.48,29.23,"De spots en hun adressen\nzijn nog zichtbaar."],[29.86,31.37,"Ga naar het menu File."],[31.78,35.57,"Kies de snelle export van\nde huidige weergave als pdf."],[35.78,40.45,"Geef het bestand een eigen naam,\nbijvoorbeeld Lichtproef, en bewaar het."],[41.08,42.35,"Zet Audio weer aan."],[43.0,44.74,"Voor de volgende uitgave willen we niet"],[44.76,47.15,"steeds zelf de juiste\nlagen hoeven aanzetten."],[47.4,49.51,"Daar zijn exportplannen voor."],[50.29,52.88,"Klik boven in het venster op Export."],[53.09,57.76,"In een exportplan bewaar je welke\ntekeningen en lagen op de pdf komen."],[58.39,61.26,"Klik in het midden om\nhet eerste plan te maken."],[61.53,63.68,"Noem dit plan Lichtplan."],[64.01,66.03,"Begin met een nieuw titelblok en laat het"],[66.05,69.28,"nummer van de eerste\nrevisie op nul één staan."],[69.51,71.93,"Klik op Create plan."],[71.95,74.42,"Links zie je nu de naam van het plan."],[74.69,78.0,"Onder de naam staan de lagen\ndie meegaan naar de pdf."],[78.28999999999999,80.19,"Bij het maken van een\nplan begint Calque met"],[80.21000000000001,82.92,"de lagen die op dat moment zichtbaar zijn."],[83.42,85.72,"Klik bij de lagen op Clear."],[85.74,88.2,"De selectie in het plan wordt leeggemaakt."],[88.22,91.09,"Op je werkblad blijft alles gewoon staan."],[91.32,93.91,"Zet alleen de schakelaar\nnaast Lighting aan."],[94.4,96.91,"Controleer of Audio uitstaat."],[97.53999999999999,99.25,"Scrol naar de tekeningen."],[99.46000000000001,101.85,"Zorg dat Studio Noord is aangevinkt."],[102.34,106.65,"Bij een project met meerdere tekeningen\nkies je hier welke erbij horen."],[106.92,109.31,"Onze zaal is breder dan ze hoog is."],[109.64,112.95,"Kies bij de papierinstellingen\nvoor een liggend A vier."],[113.16,116.11,"Kijk ook even of de achtergrond\nop volle sterkte staat."],[117.41,120.0,"Iets verder naar beneden\nvind je het titelblok."],[120.13,123.63,"Zet de titel aan en vul Lichtplan in."],[123.65,128.04,"Laat de ondertitel leeg, dan verschijnt\ndaar vanzelf de naam van de tekening."],[128.27,130.81,"Zet ook de informatietabel aan."],[130.83,133.57,"Kies rechtsonder als positie."],[133.59,137.42000000000002,"Laat de datum en het\npaginanummer automatisch invullen."],[137.69,140.47,"Ga bovenaan naar Shared info."],[140.49,143.92000000000002,"Hier staan gegevens die je op\nmeerdere plannen kunt gebruiken."],[144.19,147.3,"Controleer of bij de\nprojectnaam Studio Noord staat."],[147.71,150.34,"Een auteur kun je hier ook invullen."],[150.57,151.96,"Klik op Preview."],[152.29,154.12,"Bekijk de hele pagina."],[154.37,158.36,"Bovenaan staat Lichtplan met de\naanduiding dat dit een concept is."],[159.27,160.7,"Loop de zes kaarten na."],[161.11,162.66,"Zijn de nummers leesbaar?"],[162.79,165.37,"Staan de laatste twee op negen en tien?"],[165.39,168.06,"En is het podium vrij van speakers?"],[168.96,172.23,"Met Export draft bewaar je een concept."],[172.4,173.67000000000002,"Kies een plek op je Mac."],[174.07999999999998,177.59,"Een concept krijgt geen eigen\nregel in de revisiegeschiedenis."],[177.86,179.73,"Is de tekening klaar voor de ploeg?"],[179.78,181.77,"Klik dan op Create revision."],[182.36,186.43,"Controleer het revisienummer en\ntyp als notitie Eerste uitgave."],[186.68,190.35,"Bij een volgende revisie kun je hier\nkort beschrijven wat er veranderd is."],[190.78,193.61,"Vink aan dat je een kopie\nin het project wilt bewaren."],[193.66,195.64,"Je project wordt daardoor iets groter,"],[195.66,198.73,"maar je kunt precies deze\npdf straks weer openen."],[199.12,203.51,"Klik rechtsonder op Create revision\nen bewaar de pdf als Lichtplan."],[204.1,205.21,"Open History."],[205.46,207.96,"Bij revisie nul één zie je de notitie,"],[207.98,210.69,"de bestandsnaam en het\ntijdstip van uitgifte."],[211.07999999999998,213.87,"Met Open bekijk je de bewaarde pdf."],[213.96,215.46,"Is iemand het bestand kwijt?"],[215.48,219.55,"Dan kun je hier een kopie opslaan,\nook als je intussen verder hebt getekend."],[220.21,221.52,"Nu het geluid."],[221.57,226.07999999999998,"Klik linksonder op het plusje en maak\neen nieuw plan met de naam Audioplan."],[226.47,230.26,"Wis ook hier de selectie van\nlagen en zet alleen Audio aan."],[230.31,233.38,"Controleer de tekening en\nde titel van dit tweede plan."],[233.77,235.24,"Bekijk de voorvertoning."],[235.29,238.96,"Nu staan de twee speakers bij het\npodium, met de aanwijzing links."],[239.13,240.68,"De lichtbrug is leeg."],[241.07,244.54,"Maak ook hiervan een revisie en\nbewaar een kopie in het project."],[244.59,248.65,"Kijk links. Beide plannen\nhebben hun eigen revisie nul één."],[248.67,251.86,"Sluit het venster en bewaar\nje project met Command S."],[252.45,254.44,"Daar zijn ze, naast elkaar."],[254.53,256.32,"Eén zaal, twee plannen."],[256.37,261.0,"Met dezelfde werkwijze maak je ook een\ntekening voor camera’s, stroom of data."],[261.25,263.24,"Veel plezier met je eigen project!"]],"file":"resources/start/Studio-Noord-08.zip"}];
+const $ = selector => document.querySelector(selector);
+const files = null;
+const web = files === null;
+if (web) $("#problem span").textContent = "Kan de video niet laden. Controleer je verbinding en herlaad de pagina.";
+const downloadURLs = new Map();
+function linkDownload(anchor, path) {
+  if (web) {
+    anchor.href = path;
+    return;
+  }
+  if (!downloadURLs.has(path)) {
+    const bytes = Uint8Array.from(atob(files[path]), c => c.charCodeAt(0));
+    const type = path.endsWith(".pdf") ? "application/pdf" : "application/zip";
+    downloadURLs.set(path, URL.createObjectURL(new Blob([bytes], {type})));
+  }
+  anchor.href = downloadURLs.get(path);
+  anchor.download = path.split("/").pop();
+}
+linkDownload($("header a"), "resources/Studio-Noord.zip");
+const last = lessons.length - 1;
+const key = "calque-studio-noord-v1";
+const pad = n => String(n).padStart(2, "0");
+const clock = seconds => Math.floor(seconds/60) + ":" + pad(Math.floor(seconds%60));
+let state = {index:0, times:{}, done:{}, captions:false};
+try {
+  const saved = JSON.parse(localStorage.getItem(key));
+  if (saved && lessons[saved.index] && saved.done && saved.times) state = saved;
+} catch {} // Local storage may be disabled for files.
+function save() {
+  try { localStorage.setItem(key, JSON.stringify(state)); } catch {}
+}
+let video = $("video");
+let current = state.index;
+const lessonHash = i => i ? "#les-" + pad(i) : "#trailer";
+function linkedLesson() {
+  const index = lessons.findIndex((_, i) => lessonHash(i) === location.hash);
+  return index < 0 ? 0 : index;
+}
+
+$("#total").textContent = clock(Math.round(lessons.reduce((sum, item) => sum + item.duration, 0))) + " min";
+const rows = lessons.map((lesson, i) => {
+  const row = document.createElement(web ? "a" : "button");
+  row.className = "lesson";
+  row.innerHTML = '<span class="number"></span><span></span><time></time>';
+  row.children[1].textContent = i ? lesson.title : "Trailer";
+  row.lastChild.textContent = clock(Math.round(lesson.duration));
+  if (web) row.href = lessonHash(i);
+  else row.onclick = () => openLesson(i);
+  $("#list").append(row);
+  $("#jump").add(new Option("", i));
+  return row;
+});
+
+function updateProgress() {
+  let count = 0;
+  rows.forEach((row, i) => {
+    const done = i && state.done[i];
+    const label = i ? pad(i) + " · " + lessons[i].title : "Trailer";
+    if (done) count++;
+    const badge = row.firstChild;
+    badge.classList.toggle("done", Boolean(done));
+    badge.innerHTML = done || !i ? '<svg aria-hidden="true"><use href="#' +
+      (done ? 'tick' : 'triangle') + '"/></svg>' : pad(i);
+    row.setAttribute("aria-label", label + (done ? ", afgerond" : ""));
+    if (current === i) row.setAttribute("aria-current", "step");
+    else row.removeAttribute("aria-current");
+    $("#jump").options[i].textContent = (done ? "✓ " : "") + label;
+  });
+  $("#bar").style.width = (100*count/last) + "%";
+  $("#count").textContent = count + " van " + last + " lessen afgerond";
+  $("#smallCount").textContent = count + "/" + last + " klaar";
+  $("#complete").checked = Boolean(state.done[current]);
+  const final = current === last;
+  $("#next span").textContent = !current ? "Start les 1" : !final ? "Volgende les" :
+    !state.done[last] ? "Les afronden" : count < last ? "Verder leren" : "Terug naar start";
+  $("#finish").hidden = !(final && state.done[last]);
+  $("#finish").textContent = count === last ? "Alle lessen afgerond. Je hebt de hele reeks doorlopen." :
+    "Les " + last + " afgerond. Met ‘Verder leren’ ga je naar de eerste openstaande les.";
+}
+
+function complete(value) {
+  state.done[current] = value;
+  updateProgress();
+  save();
+}
+function remember() {
+  if (video.readyState < 1) return;
+  const seconds = video.ended ? 0 : Math.floor(video.currentTime);
+  if (state.times[current] !== seconds) {
+    state.times[current] = seconds;
+    save();
+  }
+}
+function playFrom(seconds) {
+  if (typeof seconds === "number") {
+    video.currentTime = seconds;
+    if ($("#player").getBoundingClientRect().top < 0)
+      $("#player").scrollIntoView({block:"start"});
+  }
+  $("#play").hidden = true;
+  video.controls = true;
+  video.focus({preventScroll:true});
+  video.play().catch(() => { /* Keep native controls for browsers that require another click. */ });
+}
+function highlight() {
+  const chapters = lessons[current].chapters;
+  const t = video.currentTime;
+  Array.from($("#chapters").children).forEach((button, i) => {
+    if (t >= chapters[i][0] && (!chapters[i+1] || t < chapters[i+1][0]))
+      button.setAttribute("aria-current", "true");
+    else button.removeAttribute("aria-current");
+  });
+}
+
+function setupSubtitles(player, lesson) {
+  if (typeof VTTCue === "undefined") return;
+  const track = player.addTextTrack("subtitles", "Nederlands", "nl");
+  for (const [start, end, text] of lesson.cues) {
+    const cue = new VTTCue(start, end, text);
+    cue.snapToLines = false;
+    cue.line = 74;
+    track.addCue(cue);
+  }
+  track.mode = state.captions ? "showing" : "disabled";
+  player.textTracks.onchange = () => {
+    if (player === video) {
+      state.captions = track.mode === "showing";
+      save();
+    }
+  };
+}
+
+function openLesson(index, initial=false) {
+  if (!initial && index === current) return;
+  if (!initial) {
+    remember();
+    video.pause();
+    window.scrollTo(0,0);
+  }
+  current = state.index = index;
+  save();
+  const lesson = lessons[index];
+  const name = index ? "Les " + pad(index) : "Trailer";
+  $("#meta").textContent = name + "   ·   " + clock(Math.round(lesson.duration)) + " min";
+  $("#title").textContent = lesson.title;
+  document.title = lesson.title + " · Calque";
+  $("#jump").value = index;
+  $("#previous").hidden = !index;
+  $(".check").hidden = !index;
+  $("#task").textContent = lesson.task;
+  $("#check").textContent = lesson.check;
+  $("#exercise details").open = false;
+  linkDownload($("#file"), lesson.file);
+  $("#file span").textContent = lesson.start;
+  const pdf = lesson.file.endsWith(".pdf");
+  $("#file small").textContent = pdf ? "PDF" : "ZIP";
+  $("#hint").textContent = pdf ? "Importeer deze plattegrond in een nieuw project." :
+    "Pak de zip uit en werk in een kopie van het startbestand.";
+  $("#chapters").replaceChildren();
+  for (const [time,title] of lesson.chapters) {
+    const btn = document.createElement("button");
+    btn.className = "chapter";
+    const stamp = document.createElement("time");
+    stamp.textContent = clock(Math.round(time));
+    btn.append(stamp, title);
+    btn.onclick = () => playFrom(time);
+    $("#chapters").append(btn);
+  }
+  const player = document.createElement("video");
+  player.playsInline = true;
+  player.preload = "metadata";
+  player.poster = lesson.poster;
+  player.setAttribute("aria-label", lesson.title);
+  video.replaceWith(player);
+  video = player;
+  $("#play").hidden = false;
+  $("#problem").hidden = true;
+  $("#direct").href = lesson.video;
+  const resume = state.times[index] || 0;
+  if (resume) $("#play").dataset.resume = "Verder bij " + clock(resume);
+  else delete $("#play").dataset.resume;
+  $("#play").title = resume ? "Verder bij " + clock(resume) : "Afspelen";
+  $("#play").setAttribute("aria-label", $("#play").title);
+  player.onloadedmetadata = () => {
+    if (player !== video) return;
+    if (resume && resume < player.duration && !player.currentTime && !player.controls) {
+      player.currentTime = resume;
+    }
+  };
+  player.onloadeddata = () => {
+    if (player === video) setupSubtitles(player, lesson);
+  };
+  player.ontimeupdate = () => {
+    if (player !== video) return;
+    highlight();
+    remember();
+  };
+  player.onended = () => {
+    if (player !== video) return;
+    remember();
+    if (index) complete(true);
+  };
+  player.onerror = () => {
+    if (player !== video) return;
+    $("#play").hidden = true;
+    $("#problem").hidden = false;
+  };
+  player.src = lesson.video;
+  updateProgress();
+  highlight();
+}
+function navigate(index) {
+  if (web) location.hash = lessonHash(index);
+  else openLesson(index);
+}
+$("#jump").onchange = e => navigate(Number(e.target.value));
+$("#previous").onclick = () => navigate(current-1);
+$("#next").onclick = () => {
+  if (current < last) navigate(current+1);
+  else if (!state.done[last]) complete(true);
+  else {
+    const unfinished = lessons.findIndex((_,i) => i && !state.done[i]);
+    navigate(unfinished > 0 ? unfinished : 0);
+  }
+};
+$("#complete").onchange = e => complete(e.target.checked);
+$("#play").onclick = () => playFrom();
+window.addEventListener("pagehide", remember);
+if (web) {
+  if (location.hash) current = linkedLesson();
+  else if (current) history.replaceState(null, "", lessonHash(current));
+  window.addEventListener("hashchange", () => openLesson(linkedLesson()));
+}
+openLesson(current, true);
+</script>
+</body>
+</html>

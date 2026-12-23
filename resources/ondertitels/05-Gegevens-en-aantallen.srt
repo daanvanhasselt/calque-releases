@@ -1,0 +1,293 @@
+1
+00:00:00,600 --> 00:00:01,950
+Welkom bij Calque.
+
+2
+00:00:02,360 --> 00:00:05,550
+De verhuurder wil weten hoeveel
+spots en speakers er mee moeten.
+
+3
+00:00:05,880 --> 00:00:08,500
+Dat kunnen we rechtstreeks
+uit de tekening halen.
+
+4
+00:00:08,520 --> 00:00:11,510
+En we kunnen meteen de
+gegevens van de spots aanvullen.
+
+5
+00:00:12,140 --> 00:00:13,810
+Open het project van les vijf.
+
+6
+00:00:14,300 --> 00:00:15,810
+Kijk naar de linker speaker.
+
+7
+00:00:16,380 --> 00:00:19,090
+Tellen de tekst en de pijl
+ernaast eigenlijk ook mee?
+
+8
+00:00:19,500 --> 00:00:20,450
+Laten we eens kijken.
+
+9
+00:00:21,280 --> 00:00:23,510
+Klik boven in het venster op Table.
+
+10
+00:00:23,840 --> 00:00:26,710
+Zo bekijk je dezelfde
+tekening als een lijst.
+
+11
+00:00:27,380 --> 00:00:30,010
+In dit overzicht heeft
+ieder item een eigen rij.
+
+12
+00:00:30,420 --> 00:00:35,050
+Links staat de tekening, dan
+de pagina, de laag en het type.
+
+13
+00:00:36,040 --> 00:00:39,710
+In de kolom met de labels herken
+je de zes spots en de twee speakers.
+
+14
+00:00:40,200 --> 00:00:43,220
+De tekst en de pijl zijn
+aanwijzingen op de tekening.
+
+15
+00:00:43,240 --> 00:00:44,510
+Die tellen dus niet mee.
+
+16
+00:00:45,810 --> 00:00:47,640
+We werken eerst aan de spots.
+
+17
+00:00:47,810 --> 00:00:51,880
+Open het filter Type onder
+het zoekvak en vink Spot aan.
+
+18
+00:00:52,710 --> 00:00:54,900
+De rijen met speakers zijn uit beeld.
+
+19
+00:00:55,030 --> 00:00:58,010
+Het filter verandert alleen
+welke items je hier ziet.
+
+20
+00:00:58,030 --> 00:01:00,620
+Je speakers staan nog
+gewoon op de plattegrond.
+
+21
+00:01:00,850 --> 00:01:02,150
+Kijk linksonder.
+
+22
+00:01:02,170 --> 00:01:05,040
+Je ziet nu zes van de acht items.
+
+23
+00:01:05,540 --> 00:01:07,970
+Stel dat iemand belt over de derde spot.
+
+24
+00:01:08,100 --> 00:01:13,370
+Klik in het zoekvak en typ de letter
+S, een spatie en het cijfer drie.
+
+25
+00:01:13,640 --> 00:01:15,830
+Nu heb je alleen die ene rij.
+
+26
+00:01:16,200 --> 00:01:18,660
+Rechts van het label
+staan twee lege velden,
+
+27
+00:01:18,680 --> 00:01:21,070
+voor het universe en het startadres.
+
+28
+00:01:21,900 --> 00:01:23,490
+Wil je één waarde corrigeren?
+
+29
+00:01:23,740 --> 00:01:28,210
+Selecteer de cel, druk op Return,
+typ de waarde en bevestig.
+
+30
+00:01:28,780 --> 00:01:33,170
+Hier krijgen alle spots hetzelfde
+universe, dus dat doen we zo in één keer.
+
+31
+00:01:34,000 --> 00:01:35,750
+Klik op het kruisje in het zoekvak.
+
+32
+00:01:36,000 --> 00:01:38,150
+Het filter op het type blijft staan.
+
+33
+00:01:38,810 --> 00:01:40,400
+Daar zijn de zes spots weer.
+
+34
+00:01:40,970 --> 00:01:43,200
+Ga terug naar het venster
+met de plattegrond.
+
+35
+00:01:43,630 --> 00:01:47,380
+Druk op de V en sleep een
+selectiekader om de zes spots.
+
+36
+00:01:47,790 --> 00:01:49,890
+Begin net onder de labels van de speakers,
+
+37
+00:01:49,910 --> 00:01:51,860
+zodat die buiten de selectie blijven.
+
+38
+00:01:52,690 --> 00:01:55,000
+Controleer rechts het aantal en het type.
+
+39
+00:01:55,330 --> 00:01:57,880
+Zes stuks, allemaal van het type Spot.
+
+40
+00:01:58,450 --> 00:02:01,400
+Nu kun je één wijziging op
+de hele selectie toepassen.
+
+41
+00:02:02,070 --> 00:02:03,660
+Klik bij Universe.
+
+42
+00:02:03,910 --> 00:02:05,980
+Typ een één en druk op Return.
+
+43
+00:02:06,390 --> 00:02:08,050
+Laat het adres nog even leeg.
+
+44
+00:02:08,070 --> 00:02:10,460
+Daar krijgt iedere spot
+straks een ander getal.
+
+45
+00:02:11,210 --> 00:02:12,240
+Kijk op de brug.
+
+46
+00:02:12,570 --> 00:02:15,520
+Bij alle zes de spots
+staat nu een één naast de U.
+
+47
+00:02:16,660 --> 00:02:18,090
+Ga terug naar de tabel.
+
+48
+00:02:18,180 --> 00:02:20,450
+Filter zo nodig opnieuw op Spot.
+
+49
+00:02:20,580 --> 00:02:23,610
+Loop de kolom Universe
+van boven naar beneden na.
+
+50
+00:02:23,700 --> 00:02:25,330
+Zes keer een één.
+
+51
+00:02:25,960 --> 00:02:27,870
+Nu willen we ook de speakers meetellen.
+
+52
+00:02:28,120 --> 00:02:30,470
+Klik rechts op Clear filters.
+
+53
+00:02:30,860 --> 00:02:32,450
+De speakers staan er weer bij.
+
+54
+00:02:32,860 --> 00:02:34,130
+Zie je de streepjes?
+
+55
+00:02:34,220 --> 00:02:37,010
+De speakers in ons project hebben
+die twee velden helemaal niet.
+
+56
+00:02:37,990 --> 00:02:41,100
+Klik rechtsboven op Summary
+om de aantallen te bekijken.
+
+57
+00:02:41,770 --> 00:02:44,640
+We beginnen met één totaal. Acht stuks.
+
+58
+00:02:45,050 --> 00:02:47,600
+Voor de verhuurder willen
+we dat aantal uitsplitsen.
+
+59
+00:02:48,190 --> 00:02:51,290
+Klik links bij de groepen
+op het plusje en kies Type.
+
+60
+00:02:51,310 --> 00:02:54,100
+Klap zo nodig het totaal
+open met het pijltje.
+
+61
+00:02:54,530 --> 00:02:57,840
+Twee speakers en zes spots. Samen acht.
+
+62
+00:02:57,970 --> 00:03:00,590
+Zo kun je straks ook
+camera’s, stroompunten of
+
+63
+00:03:00,610 --> 00:03:03,600
+datapunten tellen, als je
+daar eigen types voor maakt.
+
+64
+00:03:04,070 --> 00:03:05,180
+Bewaar je project.
+
+65
+00:03:05,430 --> 00:03:07,330
+In de volgende les verdelen we de zes
+
+66
+00:03:07,350 --> 00:03:10,460
+startadressen automatisch,
+van links naar rechts.

@@ -1,0 +1,325 @@
+1
+00:00:00,600 --> 00:00:01,950
+Welkom bij Calque.
+
+2
+00:00:02,360 --> 00:00:06,630
+We hangen zes spots op de lichtbrug en
+zetten twee speakers naast het podium.
+
+3
+00:00:06,840 --> 00:00:08,950
+Kijk eens naar de
+afstanden tussen de spots.
+
+4
+00:00:09,000 --> 00:00:10,870
+Hoe krijg je die zo mooi gelijk?
+
+5
+00:00:11,500 --> 00:00:13,800
+Open het startbestand van les vier.
+
+6
+00:00:13,820 --> 00:00:16,490
+Hier staan allebei de
+types al in de bibliotheek.
+
+7
+00:00:16,700 --> 00:00:19,080
+Links op de tekening zie je de coulissen.
+
+8
+00:00:19,100 --> 00:00:22,130
+De dunne lijn vóór het
+podium is onze lichtbrug.
+
+9
+00:00:22,640 --> 00:00:24,620
+Klik rechts op Lighting.
+
+10
+00:00:24,640 --> 00:00:27,350
+Alles wat je nu tekent, komt op deze laag.
+
+11
+00:00:28,170 --> 00:00:32,240
+Open boven de tekening
+het menu Item en kies Spot.
+
+12
+00:00:32,510 --> 00:00:34,730
+Rechts staat de manier van plaatsen.
+
+13
+00:00:34,750 --> 00:00:36,050
+Begin met Single.
+
+14
+00:00:36,070 --> 00:00:40,180
+Dat is handig als je van elk armatuur
+al precies weet waar het moet komen.
+
+15
+00:00:40,450 --> 00:00:43,640
+Klik op de brug, iets
+rechts van de linker steun.
+
+16
+00:00:43,870 --> 00:00:45,650
+Daar is de eerste spot.
+
+17
+00:00:45,670 --> 00:00:48,460
+De twee waarden onder het
+label vullen we later in.
+
+18
+00:00:48,970 --> 00:00:50,560
+Zet de tweede ernaast.
+
+19
+00:00:50,650 --> 00:00:54,200
+Probeer hem eens iets hoger te zetten,
+dan kunnen we zo het verschil zien.
+
+20
+00:00:54,750 --> 00:00:58,100
+Plaats de derde en de vierde
+een stukje verder naar rechts.
+
+21
+00:00:58,190 --> 00:01:00,820
+Laat gerust wat extra
+ruimte tussen de spots.
+
+22
+00:01:01,330 --> 00:01:03,320
+En dan nog twee aan het eind van de brug.
+
+23
+00:01:03,650 --> 00:01:06,880
+Druk op de V om terug te
+gaan naar de selectiepijl.
+
+24
+00:01:07,740 --> 00:01:11,770
+Begin op een leeg stuk van de
+tekening, links boven de eerste spot.
+
+25
+00:01:11,900 --> 00:01:14,730
+Sleep een kader tot
+voorbij de laatste kaart.
+
+26
+00:01:15,200 --> 00:01:16,380
+Kijk even rechts.
+
+27
+00:01:16,400 --> 00:01:18,870
+Daar zie je of je alle zes
+de spots te pakken hebt.
+
+28
+00:01:19,620 --> 00:01:22,770
+Pak een blauw rondje vast en
+sleep het een stukje omhoog.
+
+29
+00:01:22,820 --> 00:01:24,050
+De rest gaat mee.
+
+30
+00:01:24,180 --> 00:01:26,890
+Maak die beweging weer
+ongedaan met Command Z.
+
+31
+00:01:27,720 --> 00:01:31,950
+Ga boven in de menubalk naar
+Arrange en kies Align Middle.
+
+32
+00:01:32,120 --> 00:01:33,550
+Kijk naar de blauwe rondjes.
+
+33
+00:01:33,720 --> 00:01:35,230
+Ze hangen nu op één lijn.
+
+34
+00:01:36,060 --> 00:01:39,090
+Kies in hetzelfde menu
+Distribute Horizontally.
+
+35
+00:01:39,420 --> 00:01:41,520
+De buitenste spots blijven staan.
+
+36
+00:01:41,540 --> 00:01:44,930
+De vier ertussen schuiven op
+tot de afstanden gelijk zijn.
+
+37
+00:01:45,430 --> 00:01:46,850
+Dat kan ook in één keer.
+
+38
+00:01:46,870 --> 00:01:48,860
+We proberen het op dezelfde plek.
+
+39
+00:01:49,030 --> 00:01:53,340
+Controleer of alleen de zes spots
+geselecteerd zijn en druk op Delete.
+
+40
+00:01:53,850 --> 00:01:57,160
+Kies opnieuw Spot en klik rechts op Grid.
+
+41
+00:01:57,290 --> 00:02:00,560
+Met een raster kun je
+ook één enkele rij maken.
+
+42
+00:02:00,910 --> 00:02:03,180
+Sleep een smalle rechthoek over de brug.
+
+43
+00:02:03,310 --> 00:02:06,740
+Leg het midden van het kader op de
+lijn waar de spots moeten hangen.
+
+44
+00:02:06,970 --> 00:02:09,600
+Met de hoekpunten kun je
+de breedte nog aanpassen.
+
+45
+00:02:09,730 --> 00:02:13,360
+De linker en de rechter rand bepalen
+waar de buitenste spots komen.
+
+46
+00:02:13,750 --> 00:02:15,260
+Gebruik de pijltjes rechts.
+
+47
+00:02:15,750 --> 00:02:19,620
+Zet het aantal rijen op één
+en het aantal kolommen op zes.
+
+48
+00:02:20,090 --> 00:02:21,840
+Staat er zes onder de instellingen?
+
+49
+00:02:22,010 --> 00:02:23,360
+Klik dan op Place.
+
+50
+00:02:23,950 --> 00:02:25,380
+Daar hangt de hele rij.
+
+51
+00:02:25,790 --> 00:02:30,100
+Ga met de V terug naar selecteren
+en klik op een leeg stuk van de zaal.
+
+52
+00:02:31,000 --> 00:02:32,030
+Nu de speakers.
+
+53
+00:02:32,360 --> 00:02:34,350
+Klik eerst op de laag Audio.
+
+54
+00:02:34,520 --> 00:02:37,950
+Zo kun je straks de luidsprekers
+los van het licht bekijken.
+
+55
+00:02:38,180 --> 00:02:43,250
+Kies bij Item het type Speaker en
+controleer rechts of Single weer aanstaat.
+
+56
+00:02:43,520 --> 00:02:46,150
+Klik links op het podium,
+vlak bij de voorrand.
+
+57
+00:02:46,320 --> 00:02:49,590
+De luidspreker krijgt
+vanzelf het label PA 1.
+
+58
+00:02:50,260 --> 00:02:53,050
+Zet de tweede op dezelfde
+hoogte aan de andere kant.
+
+59
+00:02:53,720 --> 00:02:56,030
+Met de T kies je het tekstgereedschap.
+
+60
+00:02:56,200 --> 00:03:00,110
+Klik schuin boven de linker
+speaker en typ PA links.
+
+61
+00:03:00,360 --> 00:03:01,870
+Rond de tekstbewerking af.
+
+62
+00:03:02,460 --> 00:03:03,730
+Druk nu op de A.
+
+63
+00:03:04,060 --> 00:03:06,610
+Sleep vanaf de tekst in
+de richting van de speaker.
+
+64
+00:03:06,860 --> 00:03:09,010
+De punt van de pijl komt waar je loslaat.
+
+65
+00:03:09,910 --> 00:03:11,020
+Tijd voor de controle.
+
+66
+00:03:11,270 --> 00:03:13,100
+Verberg Lighting met het oogje.
+
+67
+00:03:13,350 --> 00:03:16,020
+Zie je de twee speakers,
+de tekst en de pijl?
+
+68
+00:03:16,410 --> 00:03:18,720
+Zet het licht weer aan en verberg Audio.
+
+69
+00:03:18,970 --> 00:03:21,760
+Nu horen alleen de zes
+spots over te blijven.
+
+70
+00:03:21,990 --> 00:03:24,780
+Maak beide lagen weer
+zichtbaar en bewaar je werk.
+
+71
+00:03:24,830 --> 00:03:26,970
+In de volgende les
+tellen we het materiaal en
+
+72
+00:03:26,990 --> 00:03:29,460
+vullen we voor alle spots het universe in.

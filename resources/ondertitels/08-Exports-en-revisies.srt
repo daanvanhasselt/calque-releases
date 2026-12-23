@@ -1,0 +1,386 @@
+1
+00:00:00,600 --> 00:00:03,260
+Welkom bij de laatste les van Calque.
+
+2
+00:00:03,280 --> 00:00:07,500
+De spots hangen, de adressen kloppen
+en de speakers staan op hun plek.
+
+3
+00:00:07,520 --> 00:00:09,740
+Nu wil de lichtploeg een lichtplan.
+
+4
+00:00:09,760 --> 00:00:12,750
+En de geluidsploeg wil
+alleen de speakers zien.
+
+5
+00:00:13,060 --> 00:00:15,290
+Open het startbestand van les acht.
+
+6
+00:00:15,500 --> 00:00:18,530
+Eerst maken we even snel
+een pdf voor overleg.
+
+7
+00:00:18,780 --> 00:00:21,090
+Verberg de laag Audio met het oogje.
+
+8
+00:00:22,080 --> 00:00:23,430
+Kijk naar het podium.
+
+9
+00:00:23,600 --> 00:00:26,350
+De luidsprekers en de
+groene tekst zijn weg.
+
+10
+00:00:26,480 --> 00:00:29,230
+De spots en hun adressen
+zijn nog zichtbaar.
+
+11
+00:00:29,860 --> 00:00:31,370
+Ga naar het menu File.
+
+12
+00:00:31,780 --> 00:00:35,570
+Kies de snelle export van
+de huidige weergave als pdf.
+
+13
+00:00:35,780 --> 00:00:40,450
+Geef het bestand een eigen naam,
+bijvoorbeeld Lichtproef, en bewaar het.
+
+14
+00:00:41,080 --> 00:00:42,350
+Zet Audio weer aan.
+
+15
+00:00:43,000 --> 00:00:44,740
+Voor de volgende uitgave willen we niet
+
+16
+00:00:44,760 --> 00:00:47,150
+steeds zelf de juiste
+lagen hoeven aanzetten.
+
+17
+00:00:47,400 --> 00:00:49,510
+Daar zijn exportplannen voor.
+
+18
+00:00:50,290 --> 00:00:52,880
+Klik boven in het venster op Export.
+
+19
+00:00:53,090 --> 00:00:57,760
+In een exportplan bewaar je welke
+tekeningen en lagen op de pdf komen.
+
+20
+00:00:58,390 --> 00:01:01,260
+Klik in het midden om
+het eerste plan te maken.
+
+21
+00:01:01,530 --> 00:01:03,680
+Noem dit plan Lichtplan.
+
+22
+00:01:04,010 --> 00:01:06,030
+Begin met een nieuw titelblok en laat het
+
+23
+00:01:06,050 --> 00:01:09,280
+nummer van de eerste
+revisie op nul één staan.
+
+24
+00:01:09,510 --> 00:01:11,930
+Klik op Create plan.
+
+25
+00:01:11,950 --> 00:01:14,420
+Links zie je nu de naam van het plan.
+
+26
+00:01:14,690 --> 00:01:18,000
+Onder de naam staan de lagen
+die meegaan naar de pdf.
+
+27
+00:01:18,290 --> 00:01:20,190
+Bij het maken van een
+plan begint Calque met
+
+28
+00:01:20,210 --> 00:01:22,920
+de lagen die op dat moment zichtbaar zijn.
+
+29
+00:01:23,420 --> 00:01:25,720
+Klik bij de lagen op Clear.
+
+30
+00:01:25,740 --> 00:01:28,200
+De selectie in het plan wordt leeggemaakt.
+
+31
+00:01:28,220 --> 00:01:31,090
+Op je werkblad blijft alles gewoon staan.
+
+32
+00:01:31,320 --> 00:01:33,910
+Zet alleen de schakelaar
+naast Lighting aan.
+
+33
+00:01:34,400 --> 00:01:36,910
+Controleer of Audio uitstaat.
+
+34
+00:01:37,540 --> 00:01:39,250
+Scrol naar de tekeningen.
+
+35
+00:01:39,460 --> 00:01:41,850
+Zorg dat Studio Noord is aangevinkt.
+
+36
+00:01:42,340 --> 00:01:46,650
+Bij een project met meerdere tekeningen
+kies je hier welke erbij horen.
+
+37
+00:01:46,920 --> 00:01:49,310
+Onze zaal is breder dan ze hoog is.
+
+38
+00:01:49,640 --> 00:01:52,950
+Kies bij de papierinstellingen
+voor een liggend A vier.
+
+39
+00:01:53,160 --> 00:01:56,110
+Kijk ook even of de achtergrond
+op volle sterkte staat.
+
+40
+00:01:57,410 --> 00:02:00,000
+Iets verder naar beneden
+vind je het titelblok.
+
+41
+00:02:00,130 --> 00:02:03,630
+Zet de titel aan en vul Lichtplan in.
+
+42
+00:02:03,650 --> 00:02:08,040
+Laat de ondertitel leeg, dan verschijnt
+daar vanzelf de naam van de tekening.
+
+43
+00:02:08,270 --> 00:02:10,810
+Zet ook de informatietabel aan.
+
+44
+00:02:10,830 --> 00:02:13,570
+Kies rechtsonder als positie.
+
+45
+00:02:13,590 --> 00:02:17,420
+Laat de datum en het
+paginanummer automatisch invullen.
+
+46
+00:02:17,690 --> 00:02:20,470
+Ga bovenaan naar Shared info.
+
+47
+00:02:20,490 --> 00:02:23,920
+Hier staan gegevens die je op
+meerdere plannen kunt gebruiken.
+
+48
+00:02:24,190 --> 00:02:27,300
+Controleer of bij de
+projectnaam Studio Noord staat.
+
+49
+00:02:27,710 --> 00:02:30,340
+Een auteur kun je hier ook invullen.
+
+50
+00:02:30,570 --> 00:02:31,960
+Klik op Preview.
+
+51
+00:02:32,290 --> 00:02:34,120
+Bekijk de hele pagina.
+
+52
+00:02:34,370 --> 00:02:38,360
+Bovenaan staat Lichtplan met de
+aanduiding dat dit een concept is.
+
+53
+00:02:39,270 --> 00:02:40,700
+Loop de zes kaarten na.
+
+54
+00:02:41,110 --> 00:02:42,660
+Zijn de nummers leesbaar?
+
+55
+00:02:42,790 --> 00:02:45,370
+Staan de laatste twee op negen en tien?
+
+56
+00:02:45,390 --> 00:02:48,060
+En is het podium vrij van speakers?
+
+57
+00:02:48,960 --> 00:02:52,230
+Met Export draft bewaar je een concept.
+
+58
+00:02:52,400 --> 00:02:53,670
+Kies een plek op je Mac.
+
+59
+00:02:54,080 --> 00:02:57,590
+Een concept krijgt geen eigen
+regel in de revisiegeschiedenis.
+
+60
+00:02:57,860 --> 00:02:59,730
+Is de tekening klaar voor de ploeg?
+
+61
+00:02:59,780 --> 00:03:01,770
+Klik dan op Create revision.
+
+62
+00:03:02,360 --> 00:03:06,430
+Controleer het revisienummer en
+typ als notitie Eerste uitgave.
+
+63
+00:03:06,680 --> 00:03:10,350
+Bij een volgende revisie kun je hier
+kort beschrijven wat er veranderd is.
+
+64
+00:03:10,780 --> 00:03:13,610
+Vink aan dat je een kopie
+in het project wilt bewaren.
+
+65
+00:03:13,660 --> 00:03:15,640
+Je project wordt daardoor iets groter,
+
+66
+00:03:15,660 --> 00:03:18,730
+maar je kunt precies deze
+pdf straks weer openen.
+
+67
+00:03:19,120 --> 00:03:23,510
+Klik rechtsonder op Create revision
+en bewaar de pdf als Lichtplan.
+
+68
+00:03:24,100 --> 00:03:25,210
+Open History.
+
+69
+00:03:25,460 --> 00:03:27,960
+Bij revisie nul één zie je de notitie,
+
+70
+00:03:27,980 --> 00:03:30,690
+de bestandsnaam en het
+tijdstip van uitgifte.
+
+71
+00:03:31,080 --> 00:03:33,870
+Met Open bekijk je de bewaarde pdf.
+
+72
+00:03:33,960 --> 00:03:35,460
+Is iemand het bestand kwijt?
+
+73
+00:03:35,480 --> 00:03:39,550
+Dan kun je hier een kopie opslaan,
+ook als je intussen verder hebt getekend.
+
+74
+00:03:40,210 --> 00:03:41,520
+Nu het geluid.
+
+75
+00:03:41,570 --> 00:03:46,080
+Klik linksonder op het plusje en maak
+een nieuw plan met de naam Audioplan.
+
+76
+00:03:46,470 --> 00:03:50,260
+Wis ook hier de selectie van
+lagen en zet alleen Audio aan.
+
+77
+00:03:50,310 --> 00:03:53,380
+Controleer de tekening en
+de titel van dit tweede plan.
+
+78
+00:03:53,770 --> 00:03:55,240
+Bekijk de voorvertoning.
+
+79
+00:03:55,290 --> 00:03:58,960
+Nu staan de twee speakers bij het
+podium, met de aanwijzing links.
+
+80
+00:03:59,130 --> 00:04:00,680
+De lichtbrug is leeg.
+
+81
+00:04:01,070 --> 00:04:04,540
+Maak ook hiervan een revisie en
+bewaar een kopie in het project.
+
+82
+00:04:04,590 --> 00:04:08,650
+Kijk links. Beide plannen
+hebben hun eigen revisie nul één.
+
+83
+00:04:08,670 --> 00:04:11,860
+Sluit het venster en bewaar
+je project met Command S.
+
+84
+00:04:12,450 --> 00:04:14,440
+Daar zijn ze, naast elkaar.
+
+85
+00:04:14,530 --> 00:04:16,320
+Eén zaal, twee plannen.
+
+86
+00:04:16,370 --> 00:04:21,000
+Met dezelfde werkwijze maak je ook een
+tekening voor camera’s, stroom of data.
+
+87
+00:04:21,250 --> 00:04:23,240
+Veel plezier met je eigen project!

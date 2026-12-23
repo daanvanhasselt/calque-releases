@@ -1,0 +1,162 @@
+1
+00:00:00,550 --> 00:00:02,460
+Hoi! Welkom bij Calque.
+
+2
+00:00:02,790 --> 00:00:07,180
+In deze eerste tutorial plaats je een
+spot op de lichtbrug van Studio Noord.
+
+3
+00:00:07,530 --> 00:00:09,840
+Je kunt van alles intekenen
+op een plattegrond.
+
+4
+00:00:09,930 --> 00:00:14,160
+Denk aan speakers, camera’s,
+stroompunten en datapunten.
+
+5
+00:00:14,710 --> 00:00:16,820
+Vandaag beginnen we met licht.
+
+6
+00:00:17,110 --> 00:00:19,340
+Open het oefenbestand bij deze video.
+
+7
+00:00:19,430 --> 00:00:21,900
+De plattegrond en het
+type Spot staan al klaar.
+
+8
+00:00:22,830 --> 00:00:25,100
+Links zie je de tekeningen in je project.
+
+9
+00:00:25,150 --> 00:00:26,660
+We hebben er nu één.
+
+10
+00:00:26,830 --> 00:00:28,340
+In het midden zie je de zaal.
+
+11
+00:00:28,850 --> 00:00:30,760
+Bovenaan ligt het podium.
+
+12
+00:00:30,930 --> 00:00:33,320
+Die dunne lijn tussen
+het podium en de stoelen?
+
+13
+00:00:33,410 --> 00:00:34,600
+Dat is de lichtbrug.
+
+14
+00:00:35,410 --> 00:00:37,720
+Ben je bij het inzoomen
+het overzicht kwijt?
+
+15
+00:00:37,810 --> 00:00:40,840
+Met Command negen past de
+hele tekening weer in beeld.
+
+16
+00:00:41,790 --> 00:00:43,300
+Rechts staan de lagen.
+
+17
+00:00:43,550 --> 00:00:44,740
+Klik op Lighting.
+
+18
+00:00:45,070 --> 00:00:47,620
+Op die laag komt zo
+meteen je spot te staan.
+
+19
+00:00:48,010 --> 00:00:50,680
+Open boven de tekening het menu Item.
+
+20
+00:00:50,810 --> 00:00:53,120
+Kies in de projectbibliotheek voor Spot.
+
+21
+00:00:54,050 --> 00:00:56,920
+Controleer rechts of je
+één spot tegelijk plaatst.
+
+22
+00:00:57,250 --> 00:00:59,160
+Klik dan links op de lichtbrug.
+
+23
+00:00:59,770 --> 00:01:01,200
+Daar is je eerste spot!
+
+24
+00:01:01,530 --> 00:01:04,240
+De letter S en het volgnummer
+verschijnen vanzelf.
+
+25
+00:01:04,920 --> 00:01:06,550
+Wil je hem een stukje opschuiven?
+
+26
+00:01:06,600 --> 00:01:08,270
+Kies eerst de selectiepijl.
+
+27
+00:01:08,520 --> 00:01:10,590
+Zo voorkom je dat je nog een spot plaatst.
+
+28
+00:01:11,470 --> 00:01:14,660
+Sleep de blauwe stip naar het
+midden van de brug en laat los.
+
+29
+00:01:15,790 --> 00:01:18,420
+Rechts zie je nu de
+eigenschappen van deze spot.
+
+30
+00:01:18,510 --> 00:01:22,820
+Vul bij Universe een één in,
+en bij het adres een negen.
+
+31
+00:01:23,830 --> 00:01:25,460
+Kijk maar onder de stip.
+
+32
+00:01:25,510 --> 00:01:27,700
+Daar staan nu precies die twee waarden.
+
+33
+00:01:28,270 --> 00:01:30,260
+Klik bij Lighting op het oogje.
+
+34
+00:01:30,350 --> 00:01:33,220
+De spot verdwijnt, maar de
+plattegrond blijft staan.
+
+35
+00:01:33,310 --> 00:01:35,500
+Klik nog eens en je spot is terug.
+
+36
+00:01:36,370 --> 00:01:38,720
+Bewaar je project met Command S.
+
+37
+00:01:38,850 --> 00:01:42,760
+In de volgende video begin je
+vanaf nul, met je eigen plattegrond.

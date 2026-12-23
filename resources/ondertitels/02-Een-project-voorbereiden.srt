@@ -1,0 +1,298 @@
+1
+00:00:00,600 --> 00:00:01,950
+Welkom bij Calque.
+
+2
+00:00:02,200 --> 00:00:05,070
+Vandaag maak je een nieuw
+project voor Studio Noord.
+
+3
+00:00:05,240 --> 00:00:06,940
+Straks heb je de plattegrond in beeld,
+
+4
+00:00:06,960 --> 00:00:09,710
+met aparte lagen voor
+de verschillende ploegen.
+
+5
+00:00:09,940 --> 00:00:13,010
+In de oefenmap zit een los
+pdf-bestand van de zaal.
+
+6
+00:00:13,260 --> 00:00:14,610
+Houd dat bij de hand.
+
+7
+00:00:14,780 --> 00:00:17,330
+Je kunt deze stappen ook
+volgen met je eigen tekening.
+
+8
+00:00:18,000 --> 00:00:21,110
+Open Calque en maak een
+nieuw project met Command N.
+
+9
+00:00:21,520 --> 00:00:23,910
+Het midden van je venster is nu nog leeg.
+
+10
+00:00:24,650 --> 00:00:27,480
+Klik in het midden op Import PDF.
+
+11
+00:00:27,690 --> 00:00:30,480
+Selecteer de pdf van
+Studio Noord en open die.
+
+12
+00:00:31,390 --> 00:00:32,500
+Kijk linksboven.
+
+13
+00:00:32,590 --> 00:00:36,020
+Daar staat een kleine versie van
+je tekening, met de naam ernaast.
+
+14
+00:00:36,110 --> 00:00:38,900
+Eén pagina, precies wat
+we hier nodig hebben.
+
+15
+00:00:39,560 --> 00:00:43,320
+Je kunt hier bijvoorbeeld per verdieping
+een aparte pdf inladen.
+
+16
+00:00:43,560 --> 00:00:45,890
+Teken je dezelfde spot op twee pagina’s?
+
+17
+00:00:45,960 --> 00:00:47,760
+Dan zijn dat twee losse items.
+
+18
+00:00:48,540 --> 00:00:50,210
+Zoom eens in op het podium.
+
+19
+00:00:50,380 --> 00:00:51,890
+Kun je de maten lezen?
+
+20
+00:00:52,060 --> 00:00:56,050
+De tekening wordt groter, maar de
+maten op de plattegrond blijven gelijk.
+
+21
+00:00:56,560 --> 00:01:00,180
+Met Command negen past de hele
+pagina weer in het venster.
+
+22
+00:01:00,200 --> 00:01:02,390
+Handig als je even kwijt bent waar je zit.
+
+23
+00:01:02,980 --> 00:01:05,240
+Soms is een bouwtekening zo druk dat je
+
+24
+00:01:05,260 --> 00:01:07,760
+eigen symbolen straks nauwelijks opvallen.
+
+25
+00:01:07,780 --> 00:01:10,410
+Kijk dan naar de schuifregelaar linksonder.
+
+26
+00:01:10,920 --> 00:01:12,670
+Schuif hem een stukje naar links.
+
+27
+00:01:12,760 --> 00:01:14,510
+De plattegrond wordt lichter.
+
+28
+00:01:14,680 --> 00:01:18,430
+Je bepaalt zelf hoeveel detail je
+op de achtergrond wilt blijven zien.
+
+29
+00:01:18,700 --> 00:01:20,890
+In onze zaal is er genoeg witruimte.
+
+30
+00:01:20,940 --> 00:01:23,210
+Zet de schuif dus weer
+helemaal naar rechts.
+
+31
+00:01:23,990 --> 00:01:25,580
+Rechts vind je de lagen.
+
+32
+00:01:25,910 --> 00:01:27,970
+Er is er al eentje voor licht, en ook voor
+
+33
+00:01:27,990 --> 00:01:30,980
+bijvoorbeeld audio, netwerk en stroom.
+
+34
+00:01:31,530 --> 00:01:35,160
+Stel, je wilt de positie van
+de regie apart kunnen aangeven.
+
+35
+00:01:35,290 --> 00:01:37,520
+Klik dan op het plusje boven de lijst.
+
+36
+00:01:38,190 --> 00:01:40,220
+De nieuwe laag staat bovenaan.
+
+37
+00:01:40,350 --> 00:01:43,460
+Geef hem de naam Regie en druk op Return.
+
+38
+00:01:43,970 --> 00:01:46,040
+Klik op het kleurvlakje naast de naam.
+
+39
+00:01:46,370 --> 00:01:47,400
+Ik kies paars.
+
+40
+00:01:47,730 --> 00:01:50,760
+Zo herken je de laag straks ook
+aan de kleur van je aantekeningen.
+
+41
+00:01:51,820 --> 00:01:54,490
+De gemarkeerde regel is de actieve laag.
+
+42
+00:01:54,540 --> 00:01:56,370
+Daar komen nieuwe objecten terecht.
+
+43
+00:01:56,700 --> 00:01:58,250
+Laten we dat even testen.
+
+44
+00:01:58,800 --> 00:02:02,910
+Selecteer de tekstknop boven
+de tekening, of druk op de T.
+
+45
+00:02:03,460 --> 00:02:05,880
+Klik in het middenpad tussen de stoelen.
+
+46
+00:02:05,900 --> 00:02:08,730
+Typ Regie en klik buiten de tekst.
+
+47
+00:02:08,900 --> 00:02:10,250
+Zie je de paarse letters?
+
+48
+00:02:11,000 --> 00:02:13,220
+Klik bij Regie op het oogje.
+
+49
+00:02:13,240 --> 00:02:15,390
+Alleen de aantekening verdwijnt.
+
+50
+00:02:15,620 --> 00:02:17,560
+De stoelen horen bij de pdf.
+
+51
+00:02:17,580 --> 00:02:18,930
+Die blijven dus staan.
+
+52
+00:02:19,100 --> 00:02:20,850
+Klik nog een keer op het oogje.
+
+53
+00:02:21,280 --> 00:02:22,830
+Kies de selectiepijl.
+
+54
+00:02:22,960 --> 00:02:26,510
+Klik op je testtekst en
+verwijder hem met de Delete-toets.
+
+55
+00:02:27,060 --> 00:02:28,890
+Het slotje heeft een andere functie.
+
+56
+00:02:29,140 --> 00:02:32,410
+Daarmee voorkom je dat je per
+ongeluk iets wijzigt op die laag.
+
+57
+00:02:32,580 --> 00:02:34,810
+Zet de laag Regie op slot.
+
+58
+00:02:35,320 --> 00:02:36,750
+Klik nu op Lighting.
+
+59
+00:02:37,080 --> 00:02:39,220
+Controleer of de regel gemarkeerd is,
+
+60
+00:02:39,240 --> 00:02:42,190
+het oogje aan staat en het slotje open is.
+
+61
+00:02:42,930 --> 00:02:45,310
+Bewaar het project met Command S.
+
+62
+00:02:45,330 --> 00:02:48,840
+Geef het een herkenbare naam en
+kies waar je het wilt bewaren.
+
+63
+00:02:49,510 --> 00:02:50,540
+Sluit het venster.
+
+64
+00:02:50,870 --> 00:02:53,420
+Open daarna het opgeslagen project opnieuw.
+
+65
+00:02:53,670 --> 00:02:57,940
+De pdf zit in het project, dus je hoeft
+hem niet nog een keer te importeren.
+
+66
+00:02:58,410 --> 00:03:03,040
+Zie je de plattegrond, de vergrendelde
+laag Regie en de actieve laag Lighting?
+
+67
+00:03:03,290 --> 00:03:05,480
+Dan ben je klaar om items te maken.
+
+68
+00:03:05,950 --> 00:03:08,330
+In de volgende les maken
+we een spot, met een eigen
+
+69
+00:03:08,350 --> 00:03:11,300
+symbool en een kaart voor
+de technische gegevens.

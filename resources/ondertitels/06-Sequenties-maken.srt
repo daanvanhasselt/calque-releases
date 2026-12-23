@@ -1,0 +1,336 @@
+1
+00:00:00,600 --> 00:00:01,950
+Welkom bij Calque.
+
+2
+00:00:02,280 --> 00:00:04,510
+Op deze lichtbrug hangen zes spots.
+
+3
+00:00:04,760 --> 00:00:07,950
+We geven ze automatisch een
+adres, van links naar rechts.
+
+4
+00:00:08,280 --> 00:00:11,710
+En wat gebeurt er als je halverwege
+een paar nummers wilt overslaan?
+
+5
+00:00:12,540 --> 00:00:14,010
+Open les zes.
+
+6
+00:00:14,140 --> 00:00:18,050
+Op de bovenste regel van elke
+kaart staat al universe één.
+
+7
+00:00:18,380 --> 00:00:20,210
+De onderste regel is leeg.
+
+8
+00:00:20,300 --> 00:00:22,210
+Die gaan we invullen met een sequentie.
+
+9
+00:00:22,960 --> 00:00:26,550
+Pak de selectiepijl en sleep
+een kader om alle zes de spots.
+
+10
+00:00:26,880 --> 00:00:28,470
+Laat de luidsprekers erbuiten.
+
+11
+00:00:29,220 --> 00:00:33,690
+Controleer rechts het aantal en klik
+onder de gegevens op Create sequence.
+
+12
+00:00:34,670 --> 00:00:38,220
+Een sequentie is een lijst van
+items in een vaste volgorde.
+
+13
+00:00:38,350 --> 00:00:40,420
+We noemen deze lijst Frontlicht.
+
+14
+00:00:41,170 --> 00:00:43,480
+Noem de eerste sectie Lichtbrug.
+
+15
+00:00:43,570 --> 00:00:45,910
+Met secties kun je later
+bijvoorbeeld de linker en
+
+16
+00:00:45,930 --> 00:00:48,600
+de rechter kant van het
+podium uit elkaar houden.
+
+17
+00:00:49,110 --> 00:00:52,540
+We willen dat de positie op de
+plattegrond de volgorde bepaalt.
+
+18
+00:00:52,630 --> 00:00:54,820
+Kies daarom Spatial order.
+
+19
+00:00:55,290 --> 00:00:59,480
+Kies bij het patroon de
+leesvolgorde en bij de as voor rijen.
+
+20
+00:00:59,610 --> 00:01:01,360
+We hebben hier maar één rij.
+
+21
+00:01:01,870 --> 00:01:05,140
+Zet de horizontale richting
+op links naar rechts.
+
+22
+00:01:05,310 --> 00:01:07,770
+Zou je de bekabeling vanaf
+de andere kant beginnen?
+
+23
+00:01:07,790 --> 00:01:10,340
+Dan kun je hier de richting omdraaien.
+
+24
+00:01:10,610 --> 00:01:12,040
+Loop de lijst even na.
+
+25
+00:01:12,130 --> 00:01:14,680
+Op de eerste plek staat
+de meest linkse spot.
+
+26
+00:01:15,010 --> 00:01:18,160
+Onderaan staat de zesde,
+helemaal rechts op de brug.
+
+27
+00:01:18,630 --> 00:01:20,380
+Klik op Create Sequence.
+
+28
+00:01:20,710 --> 00:01:22,300
+De volgorde ligt nu vast.
+
+29
+00:01:23,280 --> 00:01:24,550
+Hier zie je de sequentie.
+
+30
+00:01:24,880 --> 00:01:27,860
+De lijst bevat zes items,
+maar er is nog geen regel
+
+31
+00:01:27,880 --> 00:01:30,310
+die vertelt wat er in
+het adresveld moet komen.
+
+32
+00:01:30,820 --> 00:01:33,450
+Klik rechts bij de regels op Add Rule.
+
+33
+00:01:34,200 --> 00:01:37,070
+Geef de regel de naam DMX.
+
+34
+00:01:37,160 --> 00:01:39,390
+Zo herken je hem straks in het overzicht.
+
+35
+00:01:39,900 --> 00:01:43,410
+Naast Spot kies je het veld dat
+deze regel straks mag veranderen.
+
+36
+00:01:44,080 --> 00:01:47,270
+Kies Address. Controleer die keuze even.
+
+37
+00:01:47,360 --> 00:01:50,910
+Het universe hebben we al
+ingevuld en dat willen we zo laten.
+
+38
+00:01:51,610 --> 00:01:53,400
+Begin op adres één.
+
+39
+00:01:53,450 --> 00:01:56,480
+Dat is in dit voorbeeld
+het eerste vrije adres.
+
+40
+00:01:56,990 --> 00:01:59,650
+Onze oefenspots gebruiken elk één kanaal.
+
+41
+00:01:59,670 --> 00:02:01,850
+Kies een vaste stap van één.
+
+42
+00:02:01,870 --> 00:02:03,900
+Gebruikt jouw armatuur meer kanalen?
+
+43
+00:02:03,950 --> 00:02:07,540
+Stem dan de stap af op de
+gekozen modus van het armatuur.
+
+44
+00:02:07,810 --> 00:02:11,240
+Laat het vak voor over
+te slaan nummers nog leeg.
+
+45
+00:02:11,410 --> 00:02:16,040
+Zet de bovengrens op vijfhonderdtwaalf,
+het laatste kanaal in een universe.
+
+46
+00:02:16,550 --> 00:02:19,020
+Bewaar de regel met Save Rule.
+
+47
+00:02:19,760 --> 00:02:22,710
+Rechtsboven zie je dat de reeks
+opnieuw berekend moet worden.
+
+48
+00:02:23,040 --> 00:02:24,630
+Klik op Recalculate.
+
+49
+00:02:25,300 --> 00:02:27,170
+Je krijgt eerst een voorstel.
+
+50
+00:02:27,300 --> 00:02:31,170
+Links van elk pijltje zie je
+de oude waarde, hier nog leeg.
+
+51
+00:02:31,300 --> 00:02:34,770
+Rechts staan de nieuwe adressen,
+van één tot en met zes.
+
+52
+00:02:35,240 --> 00:02:36,270
+Klopt de volgorde?
+
+53
+00:02:36,440 --> 00:02:37,950
+Klik dan op Apply.
+
+54
+00:02:38,280 --> 00:02:40,630
+Pas nu worden de adressen ingevuld.
+
+55
+00:02:41,100 --> 00:02:44,290
+Terug op de tekening zie
+je overal universe één.
+
+56
+00:02:44,380 --> 00:02:46,530
+Daaronder lopen de adressen netjes op.
+
+57
+00:02:47,590 --> 00:02:49,900
+Stel dat we vier nummers willen overslaan.
+
+58
+00:02:50,230 --> 00:02:53,900
+Ga terug naar Frontlicht en
+klik naast de regel op Edit.
+
+59
+00:02:54,170 --> 00:02:59,160
+Typ bij Skip numbers een vijf,
+een streepje en een acht.
+
+60
+00:02:59,290 --> 00:03:02,840
+Daarmee sla je in deze regel
+vijf tot en met acht over.
+
+61
+00:03:02,970 --> 00:03:05,680
+Bewaar en klik opnieuw op Recalculate.
+
+62
+00:03:06,350 --> 00:03:08,890
+Kijk, nu zijn er maar twee wijzigingen.
+
+63
+00:03:08,910 --> 00:03:11,220
+Vijf wordt negen en zes wordt tien.
+
+64
+00:03:11,550 --> 00:03:12,660
+Klik op Apply.
+
+65
+00:03:13,410 --> 00:03:15,160
+Zoom in op de vijfde spot.
+
+66
+00:03:15,490 --> 00:03:17,843
+Zijn naam is nog steeds S vijf.
+
+67
+00:03:17,863 --> 00:03:19,480
+Zijn adres is nu negen.
+
+68
+00:03:19,890 --> 00:03:23,080
+Het label en het adres kun je
+dus los van elkaar gebruiken.
+
+69
+00:03:23,510 --> 00:03:25,100
+We draaien de proef terug.
+
+70
+00:03:25,190 --> 00:03:29,260
+Open de regel, wis de vijf tot en
+met de acht en bewaar hem opnieuw.
+
+71
+00:03:29,930 --> 00:03:31,920
+Bereken de reeks nog één keer.
+
+72
+00:03:32,090 --> 00:03:35,280
+Zie je dat negen en tien
+teruggaan naar vijf en zes?
+
+73
+00:03:35,370 --> 00:03:38,040
+Pas de wijzigingen toe
+en bewaar je project.
+
+74
+00:03:38,510 --> 00:03:40,330
+In de volgende les houden we dezelfde
+
+75
+00:03:40,350 --> 00:03:42,780
+vier adressen vrij voor het hele project.
+
+76
+00:03:42,830 --> 00:03:45,140
+Dat doen we in de DMX-patch.

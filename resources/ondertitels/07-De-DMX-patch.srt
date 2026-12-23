@@ -1,0 +1,309 @@
+1
+00:00:00,600 --> 00:00:02,150
+Welkom bij Calque.
+
+2
+00:00:02,200 --> 00:00:03,390
+De zaal belt.
+
+3
+00:00:03,560 --> 00:00:07,660
+In universe één moeten de adressen
+vijf tot en met acht vrij blijven.
+
+4
+00:00:07,680 --> 00:00:10,460
+Twee van onze spots zitten
+precies in dat bereik.
+
+5
+00:00:10,480 --> 00:00:11,950
+Hoe lossen we dat op?
+
+6
+00:00:12,620 --> 00:00:14,610
+Open het project van les zeven.
+
+7
+00:00:14,700 --> 00:00:17,200
+Kijk naar de laatste
+twee kaarten op de brug.
+
+8
+00:00:17,220 --> 00:00:19,450
+Daar staan nu vijf en zes.
+
+9
+00:00:19,740 --> 00:00:23,330
+In de vorige les sloegen we
+nummers over in één regel.
+
+10
+00:00:23,600 --> 00:00:28,260
+Deze keer geldt de afspraak voor het
+hele project, binnen één universe.
+
+11
+00:00:28,280 --> 00:00:31,910
+Open de DMX-patch met Shift,
+Command en de letter D.
+
+12
+00:00:32,820 --> 00:00:36,770
+Bij de eerste keer openen moet je
+even aangeven waar de gegevens staan.
+
+13
+00:00:36,980 --> 00:00:39,810
+Klik in het midden op Choose Item Types.
+
+14
+00:00:40,510 --> 00:00:42,020
+Vink Spot aan.
+
+15
+00:00:42,510 --> 00:00:46,100
+Dit is het enige type in ons project
+dat een DMX-adres nodig heeft.
+
+16
+00:00:47,010 --> 00:00:49,360
+De eerste keuze is het startadres.
+
+17
+00:00:49,490 --> 00:00:53,520
+Kies hier het veld Address dat we
+zelf in de bibliotheek hebben gemaakt.
+
+18
+00:00:54,070 --> 00:00:56,300
+Kies daarnaast het veld Universe.
+
+19
+00:00:56,630 --> 00:01:00,770
+Zo leest de patch voor elk armatuur
+het universe van de eigen kaart.
+
+20
+00:01:00,790 --> 00:01:03,740
+Dat werkt ook als je later een
+spot in een ander universe hangt.
+
+21
+00:01:04,730 --> 00:01:08,310
+Rechts stel je in hoeveel
+kanalen één spot gebruikt.
+
+22
+00:01:08,330 --> 00:01:10,350
+Onze oefenspot gebruikt er één.
+
+23
+00:01:10,370 --> 00:01:12,870
+Kies dus een vaste waarde van één.
+
+24
+00:01:12,890 --> 00:01:16,400
+Gebruik in je eigen plan de
+kanaalbreedte van je armatuur.
+
+25
+00:01:16,670 --> 00:01:19,540
+Klik op Apply om de patch te bekijken.
+
+26
+00:01:20,013 --> 00:01:23,513
+Dit zijn de vijfhonderdtwaalf
+kanalen van universe één.
+
+27
+00:01:23,533 --> 00:01:27,550
+Kijk linksboven altijd even of je
+het juiste universe voor je hebt.
+
+28
+00:01:27,820 --> 00:01:30,080
+De eerste zes vakjes zijn lichtblauw.
+
+29
+00:01:30,100 --> 00:01:31,760
+Dat betekent bezet.
+
+30
+00:01:31,780 --> 00:01:33,640
+Er zijn nog geen conflicten.
+
+31
+00:01:33,660 --> 00:01:35,010
+Grijs is vrij.
+
+32
+00:01:35,840 --> 00:01:37,740
+Klik op een bezet kanaal.
+
+33
+00:01:37,760 --> 00:01:41,590
+Rechts zie je bij welk item het
+hoort en op welke tekening het staat.
+
+34
+00:01:41,760 --> 00:01:43,910
+Op kanaal één vinden we de eerste spot.
+
+35
+00:01:44,890 --> 00:01:46,560
+Tijd om ruimte te maken.
+
+36
+00:01:46,730 --> 00:01:48,240
+Begin in vakje vijf.
+
+37
+00:01:48,570 --> 00:01:52,320
+Houd de muisknop ingedrukt,
+sleep naar acht en laat daar los.
+
+38
+00:01:53,070 --> 00:01:55,860
+Lees rechts boven de knoppen
+wat je hebt geselecteerd.
+
+39
+00:01:56,110 --> 00:01:58,580
+Universe één, vijf tot en met acht.
+
+40
+00:01:59,150 --> 00:02:01,940
+Onder de knoppen staan de
+twee spots die dit raakt.
+
+41
+00:02:02,370 --> 00:02:04,160
+Klik op Reserve.
+
+42
+00:02:04,370 --> 00:02:07,000
+Let nu op de kleur van de vier vakjes.
+
+43
+00:02:07,230 --> 00:02:09,250
+Zeven en acht worden oranje.
+
+44
+00:02:09,270 --> 00:02:12,010
+Die waren vrij en zijn nu gereserveerd.
+
+45
+00:02:12,030 --> 00:02:13,930
+Vijf en zes zijn rood.
+
+46
+00:02:13,950 --> 00:02:17,500
+Die zijn óók gereserveerd,
+maar daar staan nog spots op.
+
+47
+00:02:18,000 --> 00:02:19,940
+Rechts staan de twee meldingen.
+
+48
+00:02:19,960 --> 00:02:24,790
+Bij allebei zie je het label, het
+universe en het gereserveerde adres.
+
+49
+00:02:25,060 --> 00:02:29,530
+Met het vizier naast de eerste melding
+spring je naar die spot op de tekening.
+
+50
+00:02:29,800 --> 00:02:32,060
+Op de kaart staat nog altijd vijf.
+
+51
+00:02:32,080 --> 00:02:36,590
+De reservering waarschuwt ons dus,
+maar verplaatst de spot niet vanzelf.
+
+52
+00:02:36,820 --> 00:02:39,480
+We laten de bestaande
+sequentie het werk doen.
+
+53
+00:02:39,500 --> 00:02:43,450
+Klik bovenaan op Sequences
+en kies Frontlicht.
+
+54
+00:02:43,920 --> 00:02:45,590
+Laat de regel zoals hij is.
+
+55
+00:02:46,000 --> 00:02:47,910
+Klik op Recalculate.
+
+56
+00:02:48,080 --> 00:02:49,910
+Door de koppeling met de patch weet de
+
+57
+00:02:49,960 --> 00:02:52,310
+sequentie welke adressen ze moet overslaan.
+
+58
+00:02:52,580 --> 00:02:54,090
+Kijk naar het voorstel.
+
+59
+00:02:54,180 --> 00:02:56,490
+Alleen de laatste twee spots veranderen.
+
+60
+00:02:56,580 --> 00:03:00,250
+De eerste krijgt het
+eerstvolgende vrije adres, negen.
+
+61
+00:03:00,340 --> 00:03:02,170
+De tweede gaat naar tien.
+
+62
+00:03:02,680 --> 00:03:05,310
+Klik op Apply en ga terug naar de patch.
+
+63
+00:03:06,050 --> 00:03:08,720
+Zie je de vier oranje
+vakjes tussen de blauwe?
+
+64
+00:03:08,850 --> 00:03:12,960
+Zes kanalen in gebruik, vier
+gereserveerd en nul conflicten.
+
+65
+00:03:13,430 --> 00:03:16,860
+Lees op de tekening de onderste
+regel van links naar rechts.
+
+66
+00:03:16,950 --> 00:03:20,860
+Eén, twee, drie, vier, negen en tien.
+
+67
+00:03:21,270 --> 00:03:23,860
+Het universe is overal één gebleven.
+
+68
+00:03:23,990 --> 00:03:25,500
+Bewaar dit resultaat.
+
+69
+00:03:25,930 --> 00:03:27,960
+Nu kunnen de tekeningen naar de ploegen.
+
+70
+00:03:28,090 --> 00:03:32,160
+In de laatste les maken we voor
+licht en geluid elk een eigen pdf.
